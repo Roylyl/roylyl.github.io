@@ -20,7 +20,7 @@
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=20260902-1" />
   <title>罗宇伦Roy Luo</title>
   <link rel="stylesheet" href="github-stats.css?v=20261020-3" />
-  <link rel="stylesheet" href="style.css?v=20260922-2" />
+  <link rel="stylesheet" href="style.css?v=20261130-3" />
   <link rel="stylesheet" href="portfolio-additions.css?v=20260922-3" />
   <link rel="stylesheet" href="i18n.css?v=20260922-1" />
   <link rel="stylesheet" href="background-music.css?v=20260923-8" />
@@ -147,7 +147,9 @@
             <div class="experience-meta"><strong>AI音频算法实习生</strong><span>2026.09 — 至今</span></div>
           </div>
           <ul class="experience-points">
-            <li>面向iOS实机与智能眼镜端侧音频需求，搭建模型接入、批量推理、耗时统计与日志追溯流程。完成5个声音事件模型对同一批500份WAV的对照测试，形成2500条完整日志，并整理模型优势、局限与选型建议。</li>
+            <li>在智能眼镜实机跑通多路音频采集、重采样和端侧语音转写，开发Windows配套测试工具。将多路并行推理改为同步录音、一路实时转写、其余通道录后处理。真实佩戴测试中，实时转写在录音结束时追上采集进度。</li>
+            <li>搭建支持断点续测和结果导出的眼镜端声音事件识别批测流程。用同一批500条音频对比5种模型，获得2500项实测结果，比较目标命中、处理耗时和内存占用。</li>
+            <li>对656条去重录音运行3组ASR配置，共完成1968次识别。定位短录音空转写和尾字丢失的原因，修复流式识别的尾部刷新与解码收尾流程，并对问题样本和静音对照进行复测。</li>
           </ul>
         </article>
 
@@ -161,7 +163,8 @@
           </div>
           <p class="experience-sector">音视频行业 · 硬件实践</p>
           <ul class="experience-points">
-            <li>围绕儿童智能运动陪伴机器人开展竞品与技术可行性调研，整理需求、功能优先级及MVP验收要求。设计设备与App交互、状态同步和异常反馈，制作可点击原型与联动演示；参与音视频及智能硬件拆解、功能测试和问题复现。</li>
+            <li>参与儿童智能运动陪伴机器人的竞品与技术可行性调研，整理需求清单、功能优先级和MVP验收要求，为方案讨论提供依据。</li>
+            <li>设计设备与App的交互、状态同步和异常反馈，制作可点击原型和联动演示。参与音视频及智能硬件拆解、功能测试和问题复现。</li>
           </ul>
         </article>
 
@@ -174,9 +177,23 @@
             <div class="experience-meta"><strong>职能部门调研实习生</strong><span>2026.01 — 2026.02</span></div>
           </div>
           <ul class="experience-points">
-            <li>调研消费电子产品、技术方案、竞品及应用场景，梳理主要参数、核心功能、用户需求与产品定位；归纳多来源市场信息，形成结构化调研记录与阶段性结论。</li>
+            <li>调研不同消费电子产品及其应用场景，对比关键参数、核心功能、用户需求和产品定位，将多来源资料整理成结构化调研记录与阶段性结论。</li>
           </ul>
-        </article><article class="experience-card glass reveal portfolio-card"><div class="experience-head"><div><p class="project-tag">EQUIPMENT TESTING INTERNSHIP</p><h3>长沙市印梦科技有限公司</h3></div><div class="experience-meta"><strong>设备调试与测试实习</strong><span>2025.06 — 2025.09</span></div></div><ul class="experience-points"><li>参与超声波刀设备参数调试、性能测试与样机异常复现，围绕工作频率、驱动参数及运行状态开展工程验证。</li></ul></article>
+        </article>
+
+        <article class="experience-card glass reveal portfolio-card">
+          <div class="experience-head">
+            <div>
+              <p class="project-tag">EQUIPMENT TESTING INTERNSHIP</p>
+              <h3>长沙市印梦科技有限公司</h3>
+            </div>
+            <div class="experience-meta"><strong>设备调试与测试实习</strong><span>2025.06 — 2025.09</span></div>
+          </div>
+          <ul class="experience-points">
+            <li>参与超声波刀设备调试与性能测试，调整工作频率和驱动参数，记录设备运行状态，对比不同参数组合下的表现。</li>
+            <li>协助样机调试和异常复现，整理测试数据并反馈问题，积累超声换能器与驱动系统的调试经验。</li>
+          </ul>
+        </article>
       </div>
     </section>
 
@@ -212,11 +229,45 @@
           </div>
         </article>
 
+        <article class="project-card glass reveal portfolio-card" id="winplay">
+          <figure class="project-thumb dark">
+            <img src="assets/winplay-icon.webp" width="512" height="512" loading="lazy" decoding="async" alt="WinPlay应用图标" />
+          </figure>
+          <div class="project-copy">
+            <p class="project-tag">PROJECT 03</p>
+            <h3 data-i18n-static>WinPlay</h3>
+            <div class="project-facts"><span>平台：Windows</span><span>连接：USB/热点/局域网</span></div>
+            <p>在Windows上使用iPhone的CarPlay。支持USB直连、电脑热点和局域网连接，可在独立窗口用鼠标或触控板操作，并通过系统媒体控件管理播放。</p>
+            <div class="project-badges">
+              <a href="https://github.com/Roylyl/WinPlay/releases" target="_blank" rel="noopener noreferrer" aria-label="WinPlay发行附件累计下载量"><img src="https://img.shields.io/github/downloads/Roylyl/WinPlay/total?style=flat-square&amp;label=downloads&amp;color=2563eb&amp;cacheSeconds=300" alt="WinPlay发行附件累计下载量" height="20" loading="lazy" decoding="async" /></a>
+              <a href="https://github.com/Roylyl/WinPlay/stargazers" target="_blank" rel="noopener noreferrer" aria-label="WinPlay的GitHub Star数"><img src="https://img.shields.io/github/stars/Roylyl/WinPlay?style=flat-square&amp;label=stars&amp;color=2563eb&amp;cacheSeconds=300" alt="WinPlay的GitHub Star数" height="20" loading="lazy" decoding="async" /></a>
+            </div>
+            <a class="button primary" href="https://github.com/Roylyl/WinPlay" target="_blank" rel="noopener noreferrer">详情·源码</a>
+          </div>
+        </article>
+
+        <article class="project-card glass reveal portfolio-card" id="macplay">
+          <figure class="project-thumb dark">
+            <img src="assets/macplay-icon.webp" width="1024" height="1024" loading="lazy" decoding="async" alt="MacPlay应用图标" />
+          </figure>
+          <div class="project-copy">
+            <p class="project-tag">PROJECT 04</p>
+            <h3 data-i18n-static>MacPlay</h3>
+            <div class="project-facts"><span>平台：macOS</span><span>连接：USB/Wi-Fi</span></div>
+            <p>在Mac上使用CarPlay，通过USB或同一Wi-Fi网络连接iPhone。可切换音频输出设备、调整画面分辨率，并用系统媒体控件管理播放。</p>
+            <div class="project-badges">
+              <a href="https://github.com/Roylyl/MacPlay/releases" target="_blank" rel="noopener noreferrer" aria-label="MacPlay发行附件累计下载量"><img src="https://img.shields.io/github/downloads/Roylyl/MacPlay/total?style=flat-square&amp;label=downloads&amp;color=2563eb&amp;cacheSeconds=300" alt="MacPlay发行附件累计下载量" height="20" loading="lazy" decoding="async" /></a>
+              <a href="https://github.com/Roylyl/MacPlay/stargazers" target="_blank" rel="noopener noreferrer" aria-label="MacPlay的GitHub Star数"><img src="https://img.shields.io/github/stars/Roylyl/MacPlay?style=flat-square&amp;label=stars&amp;color=2563eb&amp;cacheSeconds=300" alt="MacPlay的GitHub Star数" height="20" loading="lazy" decoding="async" /></a>
+            </div>
+            <a class="button primary" href="https://github.com/Roylyl/MacPlay" target="_blank" rel="noopener noreferrer">详情·源码</a>
+          </div>
+        </article>
+
         <div class="other-projects philosophy-preview glass reveal portfolio-card" id="other-projects" aria-labelledby="otherProjectsTitle">
           <div class="philosophy-preview-copy">
             <p class="eyebrow">ENGINEERING TOOLS &amp; SOFTWARE</p>
             <h2 id="otherProjectsTitle">工程工具与软件项目</h2>
-            <p class="philosophy-preview-summary">音频测试、CarPlay接收、网页翻译、桌面交互与README工具，另附Astra电脑操作实验。</p>
+            <p class="philosophy-preview-summary">音频测试、网页翻译、桌面交互与README工具，另附Astra电脑操作实验。</p>
             <span id="deer-web-translator" aria-hidden="true"></span><span id="macduo" aria-hidden="true"></span><span id="readme-writer" aria-hidden="true"></span><span id="wandu" aria-hidden="true"></span>
           </div>
           <a class="button primary" href="other-projects.html"><span class="icon-label"><span class="icon-label-text">查看其他项目</span><svg class="site-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></span></a>
@@ -330,12 +381,12 @@
   </footer>
 
   <script src="github-stats.js?v=20261020-4" defer></script>
-  <script src="i18n.js?v=20261027-5"></script>
+  <script src="i18n.js?v=20261130-5"></script>
   <script src="background-music.js?v=20261015-2"></script>
   <script src="soundshare-particles.js?v=20260923-1"></script>
   <script src="continuous-navigation.js?v=20261015-2"></script>
   <script src="regional-video.js?v=20261015-3"></script>
-  <script src="script.js?v=20261015-2"></script>
+  <script src="script.js?v=20261130-1"></script>
   <script src="region-notice.js?v=20260918-4"></script>
   <script src="nav-scroll.js?v=20261015-2"></script>
   <script src="nav-glass-optics.js?v=20260923-2"></script>

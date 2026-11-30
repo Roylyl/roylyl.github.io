@@ -4,143 +4,85 @@
 
 <h1 align="center">罗宇伦 · Roy Luo</h1>
 
-<p align="center">Consumer Electronics · Hardware · Embedded · Audio</p>
-<p align="center">以工程能力为主线，把想法做成样机。</p>
+<p align="center">面向消费电子、嵌入式系统与音频的个人作品集</p>
 
 <p align="center">
   <a href="https://roylyl.github.io/"><img src="https://img.shields.io/badge/website-roylyl.github.io-0f172a?style=flat-square" alt="个人主页"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-GPL--3.0--only-2563eb?style=flat-square" alt="GPL-3.0-only许可证"></a>
   <a href="#网站架构"><img src="https://img.shields.io/badge/HTML%20%2F%20CSS%20%2F%20JavaScript-native-485866?style=flat-square" alt="原生HTML、CSS与JavaScript"></a>
-  <a href="https://github.com/Roylyl/roylyl.github.io"><img src="https://img.shields.io/github/last-commit/Roylyl/roylyl.github.io?style=flat-square&amp;label=updated&amp;color=485866" alt="最近更新"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-GPL--3.0--only-2563eb?style=flat-square" alt="GPL-3.0-only许可证"></a>
+  <a href="https://github.com/Roylyl/roylyl.github.io/commits/main/"><img src="https://img.shields.io/github/last-commit/Roylyl/roylyl.github.io?style=flat-square&amp;label=updated&amp;color=485866" alt="仓库最近更新"></a>
 </p>
 
 <p align="center">
   <a href="https://roylyl.github.io/">访问主页</a> ·
   <a href="#主页内容">主页内容</a> ·
   <a href="#本地预览">本地预览</a> ·
-  <a href="#网站架构">网站架构</a> ·
+  <a href="#内容维护">内容维护</a> ·
   <a href="#联系与简历">联系与简历</a>
 </p>
 
-这是罗宇伦的个人主页与作品集，介绍消费电子硬件、嵌入式系统和音频产品方向的学习与实践。网站集中展示个人能力、实习经历、软硬件项目、音乐实践和产品思考，也提供简历下载与联系方式。
-
-我是湖南农业大学卓越工程师学院智能科学与技术本科生。项目实践涵盖PCB设计、嵌入式音频链路、软硬件原型、多端交互与工程验证，同时参与智能眼镜AI音频相关的模型接入与测试。作为DP音乐工作室主理人和Desk Park乐队吉他手，我也通过演出与音频设备使用理解产品的实际需求。
+我是湖南农业大学卓越工程师学院智能科学与技术本科生。这个网站记录我做过的硬件样机、嵌入式音频项目和软件工具，也收录智能眼镜等方向的实习经历、音乐实践及简历。
 
 ## 主页内容
 
-[首页](https://roylyl.github.io/)以个人介绍为起点，依次展示能力、经历、项目、音乐、社交媒体与联系方式。
+[首页](index.html)从个人介绍和技术方向开始，依次展示实习经历、项目、音乐、社交媒体和联系方式。实习区收录雷鸟创新、康通电子、深圳科创学院和印梦科技四段经历。
 
-| 内容 | 展示重点 |
+| 展示入口 | 内容 |
 | --- | --- |
-| 关于与能力 | 硬件与PCB、嵌入式与音频、工程验证、软件与产品原型。 |
-| 实习与行业经历 | 雷鸟创新、湖南康通电子、深圳科创学院的实践经历。 |
-| 项目作品 | 音享贴、超声波定向扬声器，以及音频工具、应用和网页项目。 |
-| 音乐实践 | DP音乐工作室、Desk Park乐队、演出照片和视频。 |
-| 社交与联系 | 社交平台入口、二维码、账号复制、邮箱与简历下载。 |
+| [音享贴 · LENGHE SoundShare](soundshare.html) | 蓝牙音频共享原型，介绍首版PCB、双路音频链路、多端控制和应用场景。 |
+| [超声波定向扬声器](ultrasonic.html) | 基于ESP32的定向音频样机，介绍信号链、电路、工程过程与样机画面。 |
+| [WinPlay](index.html#winplay) · [源码](https://github.com/Roylyl/WinPlay) | Windows上的CarPlay接收端，支持USB直连、电脑热点和局域网。 |
+| [MacPlay](index.html#macplay) · [源码](https://github.com/Roylyl/MacPlay) | macOS上的CarPlay接收端，支持USB或共用Wi-Fi。 |
+| [其他项目](other-projects.html) | SoundTest、ASRtest、MacDuo、READMEWriter和DeerWebTranslator，以及Astra电脑操作实验《晚渡》。 |
+| [产品与创业理念](philosophy.html) | 围绕产品判断、交互设计、技术组合、使用验证、经营与长期研究的思考。 |
 
-项目与理念通过四个详情页展开，首页保留简洁入口：
-
-| 页面 | 内容 |
-| --- | --- |
-| [音享贴 · LENGHE SoundShare](soundshare.html) | 影音共享产品原型，介绍使用流程、PCB与板级开发、音频链路、多端控制及应用场景。 |
-| [超声波定向扬声器](ultrasonic.html) | 基于ESP32的定向音频Demo，介绍系统设计、嵌入式实现、硬件推进与样机。 |
-| [工程工具与软件项目](other-projects.html) | 音频与语音识别工具、CarPlay接收端、桌面交互、网页翻译及README工具，并链接各自项目仓库。 |
-| [产品与创业理念](philosophy.html) | 产品判断、交互与学习、技术融合、使用验证、经营与研究、长期方向。 |
-
-硬件项目的详情页用于展示项目过程，不代表PCB或固件工程已经公开。其他项目页中的《晚渡》是Codex操作FL Studio的Computer Use实验，不属于个人音乐作品。
+WinPlay和MacPlay的首页卡片提供各自的GitHub下载量和Star徽标。《晚渡》由Codex GPT-6 Astra操作MacBook上的FL Studio完成，用于记录Computer Use实验。
 
 ## 浏览体验
 
-- 简体中文、繁體中文与English三种语言，简历下载随界面语言切换。
-- 桌面与手机响应式布局，顶部章节目录随滚动标记当前位置，窄屏收起为菜单。
-- 首页与详情页连续导航，支持页面直达和浏览器前进、后退。
-- 图片按需加载，配合占位与失败重试；页面使用共用的玻璃导航、圆角卡片和过渡效果。
-- 演出视频按访问地区选择YouTube或哔哩哔哩原生播放器；背景音乐与作品试听互斥，避免叠加播放。
-- 社交二维码支持放大，账号支持复制，简历提供PDF下载。
-
-语言偏好和部分访问提示保存在当前浏览器，背景音乐与跨页定位使用会话状态。视频、地区识别和GitHub统计等功能会访问对应的外部服务，其可用性取决于访客网络。
+- 桌面端顶部导航随滚动显示当前章节，窄屏可通过菜单打开目录。首页与详情页支持连续导航和浏览器前进、后退，详情页也能直接打开。
+- 支持简体中文、繁體中文与English，主页简历下载随语言切换。社交二维码可放大，账号可直接复制。
+- 图片加载时显示占位，失败后可重试。演出视频按访问地区选择YouTube或哔哩哔哩原生播放器，专题试听与背景音乐互斥。
 
 ## 本地预览
 
-网站使用原生HTML、CSS和JavaScript，没有前端依赖安装或构建步骤。安装Python3后，在仓库根目录运行预览服务器。
+在仓库根目录启动Python3预览服务器。主站使用原生HTML、CSS和JavaScript，无需安装前端依赖或打包。
 
-macOS/Linux：
+| 系统 | 命令 |
+| --- | --- |
+| macOS/Linux | `python3 scripts/preview.py 8000` |
+| Windows | `py -3 scripts/preview.py 8000` |
 
-```sh
-python3 scripts/preview.py 8000
-```
-
-Windows：
-
-```powershell
-py -3 scripts/preview.py 8000
-```
-
-打开[本地主页](http://127.0.0.1:8000/)，按`Ctrl+C`停止服务。端口被占用时，将命令和访问地址中的端口一起更换。
-
-预览服务器默认仅监听本机，并支持音频分段请求。请通过HTTP访问，避免直接双击HTML导致跨页导航、同源通信与正式网站行为不同。
+启动后打开[http://127.0.0.1:8000/](http://127.0.0.1:8000/)，按`Ctrl+C`停止。端口占用时，替换命令和浏览器地址里的端口。预览服务器默认只监听本机，支持音频分段请求。请通过HTTP浏览，以便加载详情页和本地资源。
 
 ## 网站架构
 
-个人主页采用多页面静态结构：首页加四个详情页。各页面可以独立打开，也可以通过共用导航在首页内加载详情页。页面共享外观、语言、图片加载、音频和导航模块，由GitHub Pages托管。
+主站由首页和四个详情页组成，由GitHub Pages直接提供静态页面。连续导航负责详情页加载和历史记录，共用模块负责语言、导航栏、图片加载与媒体播放。照片、应用图标、二维码、音频和简历存放在`assets/`。
 
-```text
-roylyl.github.io/
-├── index.html                   # 个人主页
-├── soundshare.html              # 音享贴详情
-├── ultrasonic.html              # 超声波定向扬声器详情
-├── other-projects.html          # 工程工具与软件项目
-├── philosophy.html              # 产品与创业理念
-├── style.css / script.js        # 首页基础样式与交互
-├── i18n.js / i18n.css           # 三语文案、语言控件与简历映射
-├── continuous-navigation.js    # 详情页加载与浏览历史
-├── site-preload.js              # 页面与静态资源预加载
-├── image-loading.js / .css      # 图片加载、占位与重试
-├── nav-liquid-glass.js / .css   # 共用玻璃导航
-├── background-music.js / .css   # 背景音乐与共用控件
-├── regional-video.js           # 演出视频地区选源
-├── portfolio-cards.css         # 共用内容卡片
-├── assets/                     # 照片、二维码、视频素材、音频与简历
-├── vendor/                     # 本地第三方依赖及许可说明
-├── scripts/preview.py          # 本地预览服务器
-├── tests/                      # 主站交互回归脚本
-└── music/                      # 独立音乐子站，另有README
-```
-
-目录树列出主要入口，其余页面专用样式与脚本位于根目录。`nav-glass-platform.js`、`nav-glass-optics.js`和`nav-glass-webgl.js`处理导航材质的平台适配与渲染；`nav-scroll.js`负责当前章节反馈；`soundshare-particles.js`提供相关页面的粒子交互。
-
-[continuous-navigation.js](continuous-navigation.js)管理四个详情页的iframe加载、浏览历史和返回位置；[site-preload.js](site-preload.js)复用浏览器HTTP缓存，在当前页面资源优先的基础上预加载站内页面与静态资源，不预下载音视频和PDF。
-
-仓库中的`music/`独立维护，有自己的播放器、数据和Service Worker，不属于个人主页的五页导航体系。相关说明见[music/README.md](music/README.md)。
+[`music/`音乐子站](music/README.md)独立维护播放器、音乐数据和Service Worker。演出视频、地区识别和GitHub徽标依赖对应的外部服务。
 
 ## 内容维护
 
-| 修改内容 | 主要入口 |
+| 要更新的内容 | 入口 |
 | --- | --- |
-| 个人介绍、经历与联系方式 | [index.html](index.html)、[script.js](script.js)。 |
-| 三语文案与简历入口 | [i18n.js](i18n.js)、[i18n.css](i18n.css)及对应页面。 |
-| 硬件项目 | [soundshare.html](soundshare.html)、[ultrasonic.html](ultrasonic.html)及各自样式、脚本。 |
-| 软件项目与实验 | [other-projects.html](other-projects.html)、[other-projects.css](other-projects.css)。 |
-| 产品与创业理念 | [philosophy.html](philosophy.html)、[philosophy.css](philosophy.css)、[philosophy.js](philosophy.js)。 |
-| 共用布局与卡片 | [style.css](style.css)、[portfolio-additions.css](portfolio-additions.css)、[portfolio-cards.css](portfolio-cards.css)。 |
-| 导航、图片和页面切换 | [nav-scroll.js](nav-scroll.js)、[image-loading.js](image-loading.js)、[continuous-navigation.js](continuous-navigation.js)、[site-preload.js](site-preload.js)。 |
-| 视频与背景音乐 | [regional-video.js](regional-video.js)、[background-music.js](background-music.js)。 |
+| 个人介绍、能力、四段实习、首页项目卡、音乐与联系方式 | [index.html](index.html) |
+| 音享贴、超声波、其他软件项目和理念详情 | [soundshare.html](soundshare.html)、[ultrasonic.html](ultrasonic.html)、[other-projects.html](other-projects.html)、[philosophy.html](philosophy.html) |
+| 三语文案和简历映射 | [i18n.js](i18n.js) |
+| 首页布局与通用卡片 | [style.css](style.css)、[portfolio-cards.css](portfolio-cards.css) |
+| 当前章节、跨页导航和资源预加载 | [nav-scroll.js](nav-scroll.js)、[continuous-navigation.js](continuous-navigation.js)、[site-preload.js](site-preload.js) |
+| 图片、演出视频、背景音乐和主页GitHub统计 | [image-loading.js](image-loading.js)、[regional-video.js](regional-video.js)、[background-music.js](background-music.js)、[github-stats.js](github-stats.js) |
 
-修改共用文案或资源时，同步实际引用页面中的语言映射和`?v=`版本参数。连续导航加载的详情页更新时，保持`continuous-navigation.js`中的`siteNavigationVersion`与`site-preload.js`的对应版本一致。
-
-简历更新保留现有文件名，同步`i18n.js`中的`resumeAssets`及页面下载链接版本。项目介绍区分当前成果和后续方向，《晚渡》继续保留实验归属说明。
+修改中文正文时同步对应的繁体、英文映射。更新CSS、JavaScript或简历后，递增受影响页面对应链接的`?v=`参数。替换简历时保留下载文件名，并同步首页链接和`i18n.js`中的`resumeAssets`。详情页导航或预加载规则调整时，核对`siteNavigationVersion`和嵌入页的版本参数。
 
 ## 发布
 
-页面和静态资源可直接通过GitHub Pages发布，无需前端打包。使用分支发布时，发布源选择`main`分支的仓库根目录，网站入口为[roylyl.github.io](https://roylyl.github.io/)。
-
-提交并推送后，由GitHub Pages更新线上内容；本地文件修改不会自动发布。页面路径保持在站点根目录，以便连续导航和预加载模块正确识别。
+GitHub Pages可从`main`分支根目录直接提供站点。推送发布分支后，由GitHub Pages更新[线上主页](https://roylyl.github.io/)。需保留现有页面路径，首页的详情链接和预加载规则以这些路径为入口。
 
 ## 联系与简历
 
 - GitHub：[@Roylyl](https://github.com/Roylyl)
 - 邮箱：[L3092105572@gmail.com](mailto:L3092105572@gmail.com)
-- 社交平台与二维码：见[个人主页](https://roylyl.github.io/)
+- 社交账号与二维码：[首页社交区](index.html#social)
 
 | 语言 | 简历 |
 | --- | --- |

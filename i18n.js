@@ -148,7 +148,6 @@
     'AI AUDIO ALGORITHM INTERNSHIP': 'AI音頻算法實習', 'AI音频算法实习生': 'AI音頻算法實習生', '职能部门调研实习生': '職能部門調研實習生', '硬件部实习': '硬件部實習', '音视频行业 · 硬件实践': '音視頻行業 · 硬件實踐',
     '2026.09 — 至今': '2026.09 — 至今', '2026.01 — 2026.02': '2026.01 — 2026.02', '2026.06 — 2026.09': '2026.06 — 2026.09',
     '参与智能眼镜音频方向的算法与技术方案研究，围绕AI音频、语音处理及智能穿戴音频场景开展资料调研、技术分析与方案整理；结合实际产品需求，对相关音频算法、开源方案及实现路径进行研究，为后续技术验证与产品方案评估提供支持。': '參與智能眼鏡音頻方向的算法及技術方案研究，圍繞AI音頻、語音處理及智能穿戴音頻場景開展資料調研、技術分析及方案整理；結合實際產品需求，研究相關音頻算法、開源方案及實現路徑，為後續技術驗證及產品方案評估提供支持。',
-    '调研消费电子产品、技术方案、竞品及应用场景，梳理主要参数、核心功能、用户需求与产品定位；归纳多来源市场信息，形成结构化调研记录与阶段性结论。': '調研消費電子產品、技術方案、競品及應用場景，梳理主要參數、核心功能、用戶需求與產品定位；歸納多來源市場資訊，形成結構化調研記錄與階段性結論。',
     '参与消费级新产品前期定义，结合竞品、市场与用户需求开展功能及技术方案调研；对音视频及智能硬件进行拆解、逆向与方案分析，梳理关键器件、功能模块及技术路径；协助测试团队开展算法与产品功能测试，完成数据记录、异常场景复现及问题跟踪。': '參與消費級新產品前期定義，結合競品、市場及使用者需要開展功能及技術方案調研；對音視頻及智能硬件進行拆解、逆向及方案分析，梳理關鍵器件、功能模組及技術路徑；協助測試團隊開展算法及產品功能測試，完成數據記錄、異常情境復現及問題跟進。',
     '同步开展竞品、市场与用户需求分析，参与某新型消费级产品定义；对音视频及智能硬件进行硬件逆向与分析，拆解关键器件、功能模块及技术路径；协助测试部开展算法测试，记录数据、复现异常并跟进问题闭环。': '同步開展競品、市場與用戶需求分析，參與某新型消費級產品定義；對音視頻及智能硬件進行硬件逆向與分析，拆解關鍵器件、功能模組及技術路徑；協助測試部開展演算法測試，記錄數據、復現異常並跟進問題閉環。',
     '围绕音视频产品与智能硬件开展技术和市场调研，把应用场景、硬件参数、技术方案与产品定位放进同一套分析框架。': '圍繞音視頻產品與智能硬件開展技術和市場調研，把應用場景、硬件參數、技術方案與產品定位放進同一套分析框架。',
@@ -310,7 +309,6 @@
     'AI AUDIO ALGORITHM INTERNSHIP': 'AI AUDIO ALGORITHM INTERNSHIP', 'AI音频算法实习生': 'AI Audio Algorithm Intern', '职能部门调研实习生': 'Research Intern, Corporate Functions', '硬件部实习': 'Hardware Engineering Intern', '音视频行业 · 硬件实践': 'Audiovisual Industry · Hardware Practice',
     '2026.09 — 至今': 'Sep 2026 — Present', '2026.01 — 2026.02': 'Jan 2026 — Feb 2026', '2026.06 — 2026.09': 'Jun 2026 — Sep 2026',
     '参与智能眼镜音频方向的算法与技术方案研究，围绕AI音频、语音处理及智能穿戴音频场景开展资料调研、技术分析与方案整理；结合实际产品需求，对相关音频算法、开源方案及实现路径进行研究，为后续技术验证与产品方案评估提供支持。': 'Participate in algorithm and technical-solution research for smart-glasses audio, focusing on AI audio, speech processing and wearable-audio scenarios. Conduct technical research on relevant audio algorithms, open-source solutions and implementation approaches based on product requirements, supporting subsequent technical validation and product-solution evaluation.',
-    '调研消费电子产品、技术方案、竞品及应用场景，梳理主要参数、核心功能、用户需求与产品定位；归纳多来源市场信息，形成结构化调研记录与阶段性结论。': 'Researched consumer electronics, technical solutions, competitors, and use cases; organized key specifications, core functions, user needs, and product positioning; synthesized market information from multiple sources into structured research records and interim findings.',
     '参与消费级新产品前期定义，结合竞品、市场与用户需求开展功能及技术方案调研；对音视频及智能硬件进行拆解、逆向与方案分析，梳理关键器件、功能模块及技术路径；协助测试团队开展算法与产品功能测试，完成数据记录、异常场景复现及问题跟踪。': 'Helped define a new consumer product through competitor analysis, market research and user-needs assessment. Disassembled and analyzed audiovisual and smart hardware to understand key components and system design. Supported algorithm and functional testing by recording results, reproducing faults and tracking issues.',
     '同步开展竞品、市场与用户需求分析，参与某新型消费级产品定义；对音视频及智能硬件进行硬件逆向与分析，拆解关键器件、功能模块及技术路径；协助测试部开展算法测试，记录数据、复现异常并跟进问题闭环。': 'Conducted competitor, market, and user-needs analysis and contributed to defining a new consumer product; reverse-engineered and analyzed audiovisual and smart hardware, breaking down key components, functional modules, and technical approaches; assisted the test team with algorithm testing, recorded data, reproduced anomalies, and followed issues through closure.',
     '围绕音视频产品与智能硬件开展技术和市场调研，把应用场景、硬件参数、技术方案与产品定位放进同一套分析框架。': 'Conduct technical and market research on audio-video products and smart hardware, evaluating use cases, hardware specifications, technical approaches, and product positioning within one framework.',
@@ -890,11 +888,6 @@
     "Equipment Testing Intern"
   ],
   [
-    "参与超声波刀设备参数调试、性能测试与样机异常复现，围绕工作频率、驱动参数及运行状态开展工程验证。",
-    "參與超聲波刀設備參數調試、性能測試與樣機異常重現，圍繞工作頻率、驅動參數及運行狀態開展工程驗證。",
-    "Helped tune and test ultrasonic cutting equipment, reproduce prototype faults and evaluate operating frequency, drive settings and device behavior."
-  ],
-  [
     "角色：个人独立全链路开发",
     "角色：個人獨立全鏈路開發",
     "Role: Sole developer"
@@ -1346,9 +1339,9 @@
     "CarPlay receiver for Mac"
   ],
   [
-    "通过USB或共用Wi-Fi接收iPhone的CarPlay画面，支持音频设备选择、分辨率设置与系统媒体控制。",
-    "透過USB或共用Wi-Fi接收iPhone的CarPlay畫面，支援音訊裝置選擇、解析度設定與系統媒體控制。",
-    "Use your Mac as a CarPlay receiver over USB or a shared Wi-Fi network. Choose audio devices, adjust the resolution and use system media controls."
+    "在Mac上使用CarPlay，通过USB或同一Wi-Fi网络连接iPhone。可切换音频输出设备、调整画面分辨率，并用系统媒体控件管理播放。",
+    "在Mac上使用CarPlay，透過USB或同一Wi-Fi網路連接iPhone。可切換音訊輸出裝置、調整畫面解析度，並用系統媒體控制項管理播放。",
+    "Use CarPlay on your Mac by connecting your iPhone over USB or the same Wi-Fi network. Switch audio output devices, adjust the display resolution, and manage playback with system media controls."
   ],
   [
     "Windows上的无线CarPlay接收端",
@@ -1356,9 +1349,9 @@
     "Wireless CarPlay receiver for Windows"
   ],
   [
-    "通过本机热点或现有局域网连接iPhone，在独立窗口显示CarPlay，支持音频播放与系统媒体控制。",
-    "透過本機熱點或現有區域網路連接iPhone，在獨立視窗顯示CarPlay，支援音訊播放與系統媒體控制。",
-    "Use your Windows PC as a wireless CarPlay receiver over its hotspot or an existing local network, with a dedicated window, audio playback and system media controls."
+    "在Windows上使用iPhone的CarPlay。支持USB直连、电脑热点和局域网连接，可在独立窗口用鼠标或触控板操作，并通过系统媒体控件管理播放。",
+    "在Windows上使用iPhone的CarPlay。支援USB直連、電腦熱點和區域網路連線，可在獨立視窗用滑鼠或觸控板操作，並透過系統媒體控制項管理播放。",
+    "Use your iPhone’s CarPlay in a dedicated window on Windows over USB, a PC hotspot, or a local network. Navigate with a mouse or trackpad and manage playback with system media controls."
   ],
   [
     "网页原位翻译扩展",
@@ -1391,9 +1384,9 @@
     "A Codex skill for writing project overviews, feature descriptions and setup instructions, with formatting guidelines, evidence tracking and offline documentation checks."
   ],
   [
-    "音频测试、CarPlay接收、网页翻译、桌面交互与README工具，另附Astra电脑操作实验。",
-    "音頻測試、CarPlay接收、網頁翻譯、桌面互動與README工具，另附Astra電腦操作實驗。",
-    "Audio testing, CarPlay receivers, web translation, desktop interaction and README tools, plus an Astra Computer Use experiment."
+    "音频测试、网页翻译、桌面交互与README工具，另附Astra电脑操作实验。",
+    "音頻測試、網頁翻譯、桌面互動與README工具，另附Astra電腦操作實驗。",
+    "Audio testing, web translation, desktop interaction and README tools, plus an Astra Computer Use experiment."
   ],
   [
     "详情·源码",
@@ -1401,9 +1394,9 @@
     "Details · Source"
   ],
   [
-    "工具06 · Codex技能",
-    "工具06 · Codex技能",
-    "TOOL 06 · CODEX SKILL"
+    "工具04 · Codex技能",
+    "工具04 · Codex技能",
+    "TOOL 04 · CODEX SKILL"
   ],
   [
     "《晚渡》完全由Codex GPT-6 Astra模型操作MacBook上的FL Studio完成，是Astra Computer Use测试，并非个人作品。可试听音频、查看工程与MIDI。",
@@ -1421,17 +1414,17 @@
     "TOOL 03 · WINDOWS"
   ],
   [
-    "TOOL 07 · WEB EXTENSION",
-    "工具07 · 瀏覽器擴充功能",
-    "TOOL 07 · WEB EXTENSION"
+    "TOOL 05 · WEB EXTENSION",
+    "工具05 · 瀏覽器擴充功能",
+    "TOOL 05 · WEB EXTENSION"
   ],
   [
-    "TOOL 05 · macOS",
-    "工具05 · macOS",
-    "TOOL 05 · macOS"
+    "TOOL 03 · macOS",
+    "工具03 · macOS",
+    "TOOL 03 · macOS"
   ]
 ].forEach(([source, traditional, english]) => { cn[source] = source; tw[source] = traditional; en[source] = english; });
-  [["TOOL 04 · macOS", "工具04 · macOS"], ["TOOL 03 · WINDOWS", "工具03 · Windows"], ["TOOL 07 · WEB EXTENSION", "工具07 · 浏览器扩展"], ["TOOL 05 · macOS", "工具05 · macOS"]].forEach(([source, simplified]) => { cn[source] = simplified; });
+  [["TOOL 04 · macOS", "工具04 · macOS"], ["TOOL 03 · WINDOWS", "工具03 · Windows"], ["TOOL 05 · WEB EXTENSION", "工具05 · 浏览器扩展"], ["TOOL 03 · macOS", "工具03 · macOS"]].forEach(([source, simplified]) => { cn[source] = simplified; });
 
   [["MacPlay发行附件累计下载量", "MacPlay發行附件累計下載量", "MacPlay total release asset downloads"], ["MacPlay的GitHub Star数", "MacPlay的GitHub Star數", "MacPlay GitHub stars"], ["WinPlay发行附件累计下载量", "WinPlay發行附件累計下載量", "WinPlay total release asset downloads"], ["WinPlay的GitHub Star数", "WinPlay的GitHub Star數", "WinPlay GitHub stars"]].forEach(([source, traditional, english]) => { cn[source] = source; tw[source] = traditional; en[source] = english; });
 
@@ -1443,16 +1436,6 @@
     "雷鸟创新技术（深圳）有限公司",
     "雷鳥創新技術（深圳）有限公司",
     "RayNeo Innovation Technology (Shenzhen) Co., Ltd."
-  ],
-  [
-    "面向iOS实机与智能眼镜端侧音频需求，搭建模型接入、批量推理、耗时统计与日志追溯流程。完成5个声音事件模型对同一批500份WAV的对照测试，形成2500条完整日志，并整理模型优势、局限与选型建议。",
-    "面向iOS實機與智能眼鏡端側音頻需求，搭建模型接入、批量推理、耗時統計與日誌追溯流程。完成5個聲音事件模型對同一批500份WAV的對照測試，形成2500條完整日誌，並整理模型優勢、局限與選型建議。",
-    "Built workflows for model integration, batch inference, timing and traceable logging for audio testing on physical iOS devices and smart-glasses applications. Compared five sound-event models on the same 500 WAV files, producing 2,500 complete logs and recommendations based on each model’s strengths and limitations."
-  ],
-  [
-    "围绕儿童智能运动陪伴机器人开展竞品与技术可行性调研，整理需求、功能优先级及MVP验收要求。设计设备与App交互、状态同步和异常反馈，制作可点击原型与联动演示；参与音视频及智能硬件拆解、功能测试和问题复现。",
-    "圍繞兒童智能運動陪伴機器人開展競品與技術可行性調研，整理需求、功能優先級及MVP驗收要求。設計設備與App互動、狀態同步和異常回饋，製作可點擊原型與聯動演示；參與音視頻及智能硬件拆解、功能測試和問題重現。",
-    "Researched competing products and technical feasibility for a children’s exercise companion robot, defining requirements, feature priorities and MVP acceptance criteria. Designed device–app interactions, state synchronization and error feedback, and built clickable prototypes and integrated demonstrations. Also contributed to hardware teardowns, functional testing and fault reproduction."
   ],
   [
     "实现音源终端－蓝牙中继－多播放终端链路，覆盖A2DP输入/输出、音频缓存、独立音量与声道分配。已验证多品牌音箱、TWS耳机和头戴式耳机，支持±40ms延迟调节。",
@@ -1478,15 +1461,31 @@
     "可复用的Codex文档技能与Python校验工具，整理项目介绍、功能与使用步骤，并检查链接、锚点、徽标及证据引用。",
     "可重用的Codex文件技能與Python校驗工具，整理項目介紹、功能與使用步驟，並檢查連結、錨點、徽標及證據引用。",
     "A reusable Codex documentation skill with Python validation tools for project overviews, features and setup instructions. Checks links, anchors, badges and supporting references."
-  ],
-  [
-    "针对歌词刷新误判切歌、旧封面覆盖新曲目的问题，实现歌曲身份关联与封面去重处理。",
-    "針對歌詞刷新誤判切歌、舊封面覆蓋新曲目的問題，實現歌曲身份關聯與封面去重處理。",
-    "Implemented track identity matching and artwork deduplication to prevent lyric updates from triggering false track changes and stale artwork from replacing the current cover."
   ]
 ].forEach(([source, traditional, english]) => { cn[source] = source; tw[source] = traditional; en[source] = english; });
 
   en['2025.06 — 2025.09'] = 'Jun 2025 — Sep 2025';
+
+  [
+    ['平台：Windows', '平台：Windows', 'Platform: Windows'],
+    ['平台：macOS', '平台：macOS', 'Platform: macOS'],
+    ['连接：USB/热点/局域网', '連線：USB/熱點/區域網路', 'Connection: USB/Hotspot/LAN'],
+    ['连接：USB/Wi-Fi', '連線：USB/Wi-Fi', 'Connection: USB/Wi-Fi'],
+    ['WinPlay应用图标', 'WinPlay應用程式圖示', 'WinPlay app icon'],
+    ['MacPlay应用图标', 'MacPlay應用程式圖示', 'MacPlay app icon']
+  ].forEach(([source, traditional, english]) => { cn[source] = source; tw[source] = traditional; en[source] = english; });
+
+  // Internship summaries for the home page.
+  [
+    ["在智能眼镜实机跑通多路音频采集、重采样和端侧语音转写，开发Windows配套测试工具。将多路并行推理改为同步录音、一路实时转写、其余通道录后处理。真实佩戴测试中，实时转写在录音结束时追上采集进度。", "在智能眼鏡實機跑通多路音頻擷取、重新取樣和端側語音轉寫，開發Windows配套測試工具。將多路並行推論改為同步錄音、一路即時轉寫、其餘通道錄後處理。實際佩戴測試中，即時轉寫在錄音結束時追上擷取進度。", "Built and tested multichannel audio capture, resampling, and on-device transcription on smart glasses, along with a Windows test tool. Replaced parallel inference with synchronized recording, live transcription on one channel, and post-processing on the others. In wear tests, live transcription caught up with audio capture by the end of the recording."],
+    ["搭建支持断点续测和结果导出的眼镜端声音事件识别批测流程。用同一批500条音频对比5种模型，获得2500项实测结果，比较目标命中、处理耗时和内存占用。", "搭建支援斷點續測和結果匯出的眼鏡端聲音事件辨識批次測試流程。用同一批500條音頻對比5種模型，取得2500項實測結果，比較目標命中、處理耗時和記憶體用量。", "Built a resumable batch testing workflow for sound event detection on the glasses, with result export. Ran five models on the same 500 audio clips and used the 2,500 on-device results to compare target detection, processing time, and memory use."],
+    ["对656条去重录音运行3组ASR配置，共完成1968次识别。定位短录音空转写和尾字丢失的原因，修复流式识别的尾部刷新与解码收尾流程，并对问题样本和静音对照进行复测。", "對656條去重錄音執行3組ASR設定，共完成1968次辨識。找出短錄音空白轉寫和尾字遺失的原因，修復串流辨識的尾部刷新與解碼收尾流程，並對問題樣本和靜音對照進行複測。", "Ran 1,968 recognition tests across three ASR configurations on 656 unique recordings. Traced empty transcripts and missing final words on short recordings to end-of-input handling, fixed buffer flushing and decoder finalization, and retested affected clips and silent controls."],
+    ["参与儿童智能运动陪伴机器人的竞品与技术可行性调研，整理需求清单、功能优先级和MVP验收要求，为方案讨论提供依据。", "參與兒童智能運動陪伴機械人的競品與技術可行性調研，整理需求清單、功能優先級和MVP驗收要求，為方案討論提供依據。", "Researched competing products and assessed technical feasibility for a children’s exercise companion robot. Documented requirements, feature priorities, and MVP acceptance criteria to support product planning."],
+    ["设计设备与App的交互、状态同步和异常反馈，制作可点击原型和联动演示。参与音视频及智能硬件拆解、功能测试和问题复现。", "設計設備與App的互動、狀態同步和異常回饋，製作可點擊原型和聯動演示。參與音視頻及智能硬件拆解、功能測試和問題重現。", "Designed device-to-app interactions, state synchronization, and error feedback. Built clickable prototypes and integration demos, and helped tear down audiovisual and smart hardware, test features, and reproduce faults."],
+    ["调研不同消费电子产品及其应用场景，对比关键参数、核心功能、用户需求和产品定位，将多来源资料整理成结构化调研记录与阶段性结论。", "調研不同消費電子產品及其應用場景，比較關鍵參數、核心功能、用戶需求和產品定位，將多來源資料整理成結構化調研記錄與階段性結論。", "Researched competing consumer electronics products and their use cases. Compared specifications, features, user needs, and market positioning, then consolidated findings from multiple sources into research notes and interim conclusions."],
+    ["参与超声波刀设备调试与性能测试，调整工作频率和驱动参数，记录设备运行状态，对比不同参数组合下的表现。", "參與超聲波刀設備調試與性能測試，調整工作頻率和驅動參數，記錄設備運行狀態，比較不同參數組合下的表現。", "Helped tune and test ultrasonic cutting equipment by adjusting operating frequencies and drive parameters, monitoring operation, and comparing performance across settings."],
+    ["协助样机调试和异常复现，整理测试数据并反馈问题，积累超声换能器与驱动系统的调试经验。", "協助樣機調試和異常重現，整理測試數據並回報問題，累積超聲換能器與驅動系統的調試經驗。", "Helped debug prototypes, reproduce faults, organize test data, and report issues while gaining hands-on experience with ultrasonic transducers and drive systems."]
+  ].forEach(([source, traditional, english]) => { cn[source] = source; tw[source] = traditional; en[source] = english; });
 
   const pageTitles = {
     'other-projects.html': { 'zh-CN': '工程工具与软件项目 · 罗宇伦Roy Luo', 'zh-TW': '工程工具與軟件項目 · 羅宇倫Roy Luo', en: 'Engineering Tools & Software · Roy Luo' },

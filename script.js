@@ -70,22 +70,15 @@ function updateMotion() {
     });
   }
 
-  // Emphasize the project card nearest to the viewport center.
-  if (projectCards.length) {
-    let active = null;
-    let best = Infinity;
+  if (!reduceMotion && window.innerWidth > 860) {
     const center = window.innerHeight * 0.54;
     projectCards.forEach((card) => {
       const rect = card.getBoundingClientRect();
       const distance = Math.abs(rect.top + rect.height / 2 - center);
-      if (distance < best) { best = distance; active = card; }
-      if (!reduceMotion && window.innerWidth > 860) {
-        const normalized = clamp(distance / window.innerHeight, 0, 1);
-        card.style.setProperty('--project-scale', (1 - normalized * 0.018).toFixed(4));
-        card.style.setProperty('--project-y', `${(normalized * 7).toFixed(2)}px`);
-      }
+      const normalized = clamp(distance / window.innerHeight);
+      card.style.setProperty('--project-scale', (1 - normalized * 0.018).toFixed(4));
+      card.style.setProperty('--project-y', `${(normalized * 7).toFixed(2)}px`);
     });
-    projectCards.forEach((card) => card.classList.toggle('is-active', card === active));
   }
 
   ticking = false;
