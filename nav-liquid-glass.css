@@ -1,3 +1,8 @@
+/* Keep layout measurable while the language, controls and lens initialize. */
+.nav-pending .liquid-glass-header { visibility: hidden; }
+.nav-pending .liquid-glass-header,
+.nav-pending .liquid-glass-header * { transition: none !important; }
+
 /* Convex optical surface: no Gaussian blur on the backdrop. */
 :is(.site-header, .ss-nav, .detail-nav, .p-nav).liquid-glass-header,
 :is(.site-header, .ss-nav, .detail-nav, .p-nav).liquid-glass-header.scrolled,

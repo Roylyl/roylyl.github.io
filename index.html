@@ -6,6 +6,13 @@
   <meta name="description" content="罗宇伦Roy Luo的工程作品集，聚焦消费电子硬件、嵌入式系统、音频产品与工程验证，展示PCB、蓝牙音频、软硬件原型、多端交互及相关工程工具。" />
   <meta name="theme-color" content="#05070b" />
   <meta name="color-scheme" content="dark" />
+  <link rel="preload" href="i18n.js?v=20261216-1" as="script" />
+  <script>
+    document.documentElement.classList.add('nav-pending');
+    document.addEventListener('DOMContentLoaded', () => {
+      requestAnimationFrame(() => document.documentElement.classList.remove('nav-pending'));
+    }, { once: true });
+  </script>
   <style>html { background: #05070b; color-scheme: dark; } body { background-color: #05070b; }</style>
   <meta property="og:title" content="罗宇伦Roy Luo" />
   <meta property="og:description" content="Consumer Electronics · Hardware · Embedded Audio · Engineering Validation" />
@@ -33,7 +40,7 @@
   <script src="image-loading.js?v=20260923-1" defer></script>
   <link rel="stylesheet" href="portfolio-cards.css?v=20260923-2" />
   <link rel="stylesheet" href="page-transitions.css?v=20260923-1" />
-  <link rel="stylesheet" href="nav-liquid-glass.css?v=20260923-16" />
+  <link rel="stylesheet" href="nav-liquid-glass.css?v=20261216-1" />
 </head>
 <body>
   <div class="bg-orb orb-1" aria-hidden="true"></div>
@@ -42,7 +49,7 @@
   <canvas class="page-particle-canvas" data-particle-canvas data-particle-mode="viewport" aria-hidden="true"></canvas>
   <div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
 
-  <header class="site-header">
+  <header class="site-header liquid-glass-header">
     <a class="brand" href="#top">
       <span class="brand-mark"><img src="assets/portrait-160.jpg?v=20260902-1" width="117" height="160" alt="罗宇伦证件照头像" /></span>
       <span>罗宇伦Roy Luo</span>
