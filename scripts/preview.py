@@ -10,6 +10,13 @@ import re
 class PreviewHandler(SimpleHTTPRequestHandler):
     extensions_map = {**SimpleHTTPRequestHandler.extensions_map, '.m4a': 'audio/mp4'}
 
+    def translate_path(self, path):
+        # Match GitHub Pages while giving real files and directories precedence.
+        raw = super().translate_path(path)
+        if not raw.endswith('/') and not Path(raw).exists() and Path(raw + '.html').is_file():
+            return raw + '.html'
+        return raw
+
     def send_head(self):
         self.remaining = None
         path = Path(self.translate_path(self.path))

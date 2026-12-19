@@ -6,7 +6,8 @@
   <meta name="description" content="音频测试、网页翻译、桌面交互与README工具，另附Astra电脑操作实验。" />
   <meta name="theme-color" content="#05070b" />
   <meta name="color-scheme" content="dark" />
-  <link rel="preload" href="i18n.js?v=20261216-1" as="script" />
+  <link rel="canonical" href="https://roylyl.top/other-projects" />
+  <link rel="preload" href="i18n.js?v=20261219-1" as="script" />
   <script>
     document.documentElement.classList.add('nav-pending');
     document.addEventListener('DOMContentLoaded', () => {
@@ -30,16 +31,16 @@
   <link rel="stylesheet" href="portfolio-cards.css?v=20260923-2" />
   <link rel="stylesheet" href="page-transitions.css?v=20260923-1" />
   <link rel="stylesheet" href="nav-liquid-glass.css?v=20261216-1" />
-  <link rel="stylesheet" href="other-projects.css?v=20261003-1" />
+  <link rel="stylesheet" href="other-projects.css?v=20261219-1" />
 </head>
 <body class="other-projects-page">
   <div class="p-progress" aria-hidden="true"><span id="pProgress"></span></div>
   <header class="p-nav liquid-glass-header">
-    <a class="p-home-link" href="index.html#other-projects" aria-label="返回主页"><svg class="site-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M19 12H5m7-7-7 7 7 7"/></svg><span class="p-home-label">返回主页</span></a>
+    <a class="p-home-link" href="/#other-projects" aria-label="返回主页"><svg class="site-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M19 12H5m7-7-7 7 7 7"/></svg><span class="p-home-label">返回主页</span></a>
     <button class="secondary-menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="contents"><span></span><span></span></button>
     <nav id="contents" aria-label="本页目录">
       <a href="#soundtest" data-i18n-static>SoundTest</a>
-      <a href="#asrtest" data-i18n-static>ASRtest</a>
+      <a href="#asrtest" data-i18n-static>ASRtest&amp;ASRtestII</a>
       <a href="#macduo" data-i18n-static>MacDuo</a>
       <a href="#readme-writer" data-i18n-static>READMEWriter</a>
       <a href="#deer-web-translator" data-i18n-static>DeerWebTranslator</a>
@@ -65,10 +66,13 @@
     <article class="other-project software-project-card portfolio-card" id="asrtest" tabindex="-1">
       <div class="project-copy">
         <p class="project-tag">TOOL 02 · AUDIO VALIDATION</p>
-        <h2 data-i18n-static>ASRtest</h2>
-        <p class="project-subtitle">本地语音识别测试</p>
-        <p>与SoundTest共用音频测试思路，集成8组ASR模型，支持流式/非流式识别及最多100份WAV批测。解决原生运行库链接与符号冲突，将Fun-ASR-Nano封装为独立XCFramework/C接口。</p>
-        <a class="tool-source-link" href="https://github.com/Roylyl/ASRtest" target="_blank" rel="noopener noreferrer"><span data-i18n-static>ASRtest</span><span><span class="icon-label"><span class="icon-label-text">详情·源码</span><svg class="site-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M7 7h10v10"/></svg></span></span></a>
+        <h2 data-i18n-static>ASRtest&amp;ASRtestII</h2>
+        <p class="project-subtitle">端侧语音识别测试与转写</p>
+        <p>ASRtest在iPhone、iPad和Apple Watch上离线测试8组语音识别模型，支持流式识别和WAV批测。ASRtestII在Android上实时转写中英文录音，支持热词和说话人区分，可选用云端模型校对并生成摘要。</p>
+        <div class="tool-source-links">
+          <a class="tool-source-link" href="https://github.com/Roylyl/ASRtest" target="_blank" rel="noopener noreferrer"><span data-i18n-static>ASRtest</span><span><span class="icon-label"><span class="icon-label-text">详情·源码</span><svg class="site-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M7 7h10v10"/></svg></span></span></a>
+          <a class="tool-source-link" href="https://github.com/Roylyl/ASRtestII" target="_blank" rel="noopener noreferrer"><span data-i18n-static>ASRtestII</span><span><span class="icon-label"><span class="icon-label-text">详情·源码</span><svg class="site-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M7 7h10v10"/></svg></span></span></a>
+        </div>
       </div>
     </article>
     <article class="other-project software-project-card portfolio-card" id="macduo" tabindex="-1">
@@ -121,18 +125,18 @@
           </div>
         </div>
       </article></section>
-    <div class="p-return"><a class="p-home-link" href="index.html#other-projects"><svg class="site-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M19 12H5m7-7-7 7 7 7"/></svg><span>返回主页</span></a></div>
+    <div class="p-return"><a class="p-home-link" href="/#other-projects"><svg class="site-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M19 12H5m7-7-7 7 7 7"/></svg><span>返回主页</span></a></div>
   </main>
   <footer class="p-footer wrap"><span>© <span id="pYear"></span> 罗宇伦Roy Luo</span><span>ENGINEERING TOOLS &amp; SOFTWARE</span><span class="music-copyright">背景音乐仅用于个人非商业展示 · 音乐版权归原权利人所有</span></footer>
-  <script src="i18n.js?v=20261216-1"></script>
+  <script src="i18n.js?v=20261219-1"></script>
   <script src="background-music.js?v=20261015-2"></script>
-  <script src="continuous-navigation.js?v=20261015-2"></script>
+  <script src="continuous-navigation.js?v=20261219-1"></script>
   <script src="philosophy.js?v=20260922-2"></script>
   <script src="region-notice.js?v=20260918-4"></script>
-  <script src="nav-scroll.js?v=20261015-2"></script>
+  <script src="nav-scroll.js?v=20261219-1"></script>
   <script src="nav-glass-optics.js?v=20260923-2"></script>
   <script src="nav-glass-platform.js?v=20260923-1"></script>
   <script src="nav-liquid-glass.js?v=20260923-18"></script>
-  <script src="site-preload.js?v=20261007-1"></script>
+  <script src="site-preload.js?v=20261219-1"></script>
 </body>
 </html>

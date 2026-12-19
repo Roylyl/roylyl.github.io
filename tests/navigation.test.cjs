@@ -105,9 +105,27 @@ function browser({ href = 'https://example.test/', state = null, navigationType 
 }
 
 test('direct fragment opens its section and keeps a clean address', () => {
-  const b = browser({ href: 'https://example.test/#projects' }); b.run('nav-scroll.js');
+  const b = browser({ href: 'https://example.test/#projects' });
+  b.run('continuous-navigation.js'); b.run('nav-scroll.js');
   b.window.dispatchEvent({ type: 'pageshow', persisted: false });
   assert.equal(b.location.hash, ''); assert.equal(b.window.scrollY, 1450);
+});
+
+test('old bookmarks retain query and section without an extra history entry', () => {
+  const b = browser({ href: 'https://example.test/soundshare.html?ref=demo#prototype', shell: false });
+  b.run('continuous-navigation.js'); b.run('nav-scroll.js');
+  b.window.dispatchEvent({ type: 'pageshow', persisted: false });
+  assert.equal(b.location.href, 'https://example.test/soundshare?ref=demo');
+  assert.equal(b.window.scrollY, 1450);
+  assert.equal(b.history.length, 1);
+});
+
+test('legacy detail and home links use clean paths in the navigation shell', () => {
+  const b = browser(); b.run('continuous-navigation.js');
+  b.click('/other-projects.html'); b.ready(b.frames()[0]);
+  assert.equal(b.location.pathname, '/other-projects');
+  b.navigate(b.frames()[0], '/index.html#projects');
+  assert.equal(b.location.href, 'https://example.test/');
 });
 
 for (const navigationType of ['reload', 'back_forward']) test(`${navigationType} restores a saved reading position`, () => {
@@ -119,7 +137,7 @@ for (const navigationType of ['reload', 'back_forward']) test(`${navigationType}
 
 test('loading feedback appears after 300ms and cancelling restores home focus and position', () => {
   const b = browser(); b.run('continuous-navigation.js'); b.window.scrollY = 900;
-  const link = b.click('/soundshare.html'), old = b.frames()[0];
+  const link = b.click('/soundshare'), old = b.frames()[0];
   b.tick(299); assert.equal(b.panel().hidden, true); b.tick(1); assert.equal(b.panel().hidden, false);
   b.action('[data-load-cancel]');
   assert.equal(b.history.length, 1); assert.equal(b.frames().length, 0);
@@ -128,37 +146,37 @@ test('loading feedback appears after 300ms and cancelling restores home focus an
 });
 
 test('retry replaces the pending frame, commits once, and ignores an outdated load', () => {
-  const b = browser(); b.run('continuous-navigation.js'); b.click('/soundshare.html');
+  const b = browser(); b.run('continuous-navigation.js'); b.click('/soundshare');
   const old = b.frames()[0]; b.tick(8000);
   assert.equal(b.document.querySelector('[data-load-retry]').hidden, false);
   b.action('[data-load-retry]'); const current = b.frames()[0];
   assert.notEqual(current, old); assert.equal(b.frames().length, 1); assert.equal(b.history.length, 1);
   b.ready(old); assert.equal(b.location.pathname, '/');
-  b.ready(current); assert.equal(b.location.pathname, '/soundshare.html'); assert.equal(b.history.length, 2);
+  b.ready(current); assert.equal(b.location.pathname, '/soundshare'); assert.equal(b.history.length, 2);
 });
 
 test('cross-page cancellation retains the previous detail document and keyboard focus', () => {
-  const b = browser(); b.run('continuous-navigation.js'); b.click('/soundshare.html');
+  const b = browser(); b.run('continuous-navigation.js'); b.click('/soundshare');
   const first = b.frames()[0]; b.ready(first); first.contentWindow.scrollY = 720;
   const focus = first.contentDocument.createElement('a'); focus.focus();
-  b.navigate(first, '/ultrasonic.html'); b.tick(300); b.action('[data-load-cancel]');
+  b.navigate(first, '/ultrasonic'); b.tick(300); b.action('[data-load-cancel]');
   assert.equal(b.frames().length, 1); assert.equal(b.frames()[0], first);
   assert.equal(first.inert, false); assert.equal(first.contentWindow.scrollY, 720);
   assert.equal(first.contentDocument.activeElement, focus); assert.equal(b.history.length, 2);
 });
 
 test('cancelling a back navigation restores its original history entry without adding one', () => {
-  const b = browser(); b.run('continuous-navigation.js'); b.click('/soundshare.html'); b.ready(b.frames()[0]);
-  b.navigate(b.frames()[0], '/ultrasonic.html'); b.ready(b.frames().at(-1));
+  const b = browser(); b.run('continuous-navigation.js'); b.click('/soundshare'); b.ready(b.frames()[0]);
+  b.navigate(b.frames()[0], '/ultrasonic'); b.ready(b.frames().at(-1));
   const previous = b.frames()[0]; previous.contentWindow.scrollY = 650;
   b.window.dispatchEvent({ type: 'scroll' }); b.history.go(-1); b.tick(300); b.action('[data-load-cancel]');
-  assert.equal(b.location.pathname, '/ultrasonic.html'); assert.equal(b.history.length, 3);
+  assert.equal(b.location.pathname, '/ultrasonic'); assert.equal(b.history.length, 3);
   assert.equal(b.frames()[0], previous); assert.equal(previous.contentWindow.scrollY, 650);
 });
 
 test('detail section navigation respects reduced motion and does not add history', () => {
-  const b = browser(); b.run('continuous-navigation.js'); b.click('/soundshare.html'); b.ready(b.frames()[0]);
-  const frame = b.frames()[0]; b.navigate(frame, '/soundshare.html#prototype');
+  const b = browser(); b.run('continuous-navigation.js'); b.click('/soundshare'); b.ready(b.frames()[0]);
+  const frame = b.frames()[0]; b.navigate(frame, '/soundshare#prototype');
   assert.equal(frame.contentDocument.getElementById('prototype').scrollOptions.behavior, 'instant');
   assert.equal(b.history.length, 2); assert.equal(b.location.hash, '');
 });

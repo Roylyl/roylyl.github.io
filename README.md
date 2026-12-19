@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://roylyl.github.io/"><img src="assets/portrait-160.jpg" width="96" alt="罗宇伦Roy Luo"></a>
+  <a href="https://roylyl.top/"><img src="assets/portrait-160.jpg" width="96" alt="罗宇伦Roy Luo"></a>
 </p>
 
 <h1 align="center">罗宇伦 · Roy Luo</h1>
@@ -7,16 +7,16 @@
 <p align="center">个人作品集 · 消费电子、嵌入式系统与音频应用</p>
 
 <p align="center">
-  <a href="https://roylyl.github.io/"><img src="https://img.shields.io/badge/GitHub%20Pages-roylyl.github.io-2563eb?style=flat-square" alt="访问个人主页"></a>
+  <a href="https://roylyl.top/"><img src="https://img.shields.io/badge/GitHub%20Pages-roylyl.top-2563eb?style=flat-square" alt="访问个人主页"></a>
   <a href="#本地预览"><img src="https://img.shields.io/badge/preview-Python%203-485866?style=flat-square" alt="使用Python3本地预览"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-GPL--3.0--only-485866?style=flat-square" alt="GPL-3.0-only许可证"></a>
   <a href="https://github.com/Roylyl/roylyl.github.io/commits/main/"><img src="https://img.shields.io/github/last-commit/Roylyl/roylyl.github.io?style=flat-square&amp;label=updated&amp;color=485866" alt="仓库最近更新"></a>
 </p>
 
 <p align="center">
-  <a href="https://roylyl.github.io/">访问主页</a> ·
+  <a href="https://roylyl.top/">访问主页</a> ·
   <a href="#代表项目">代表项目</a> ·
-  <a href="https://roylyl.github.io/other-projects.html">其他项目</a> ·
+  <a href="https://roylyl.top/other-projects">其他项目</a> ·
   <a href="#简历与联系">简历与联系</a> ·
   <a href="#本地预览">本地预览</a>
 </p>
@@ -27,22 +27,23 @@
 
 | 项目 | 用途 | 入口 |
 | --- | --- | --- |
-| 音享贴 · LENGHE SoundShare | 让两副蓝牙耳机共享同一音源，支持独立音量、声道分配和延迟校准。 | [原型与使用场景](https://roylyl.github.io/soundshare.html) |
-| 超声波定向扬声器 | 用ESP32接收蓝牙音频，通过40kHz超声调制和换能器阵列实现定向发声。 | [样机与工程过程](https://roylyl.github.io/ultrasonic.html) |
+| 音享贴 · LENGHE SoundShare | 让两副蓝牙耳机共享同一音源，支持独立音量、声道分配和延迟校准。 | [原型与使用场景](https://roylyl.top/soundshare) |
+| 超声波定向扬声器 | 用ESP32接收蓝牙音频，通过40kHz超声调制和换能器阵列实现定向发声。 | [样机与工程过程](https://roylyl.top/ultrasonic) |
 | WinPlay | 在Windows上操作iPhone的CarPlay界面，支持USB直连、电脑热点和局域网连接。 | [下载](https://github.com/Roylyl/WinPlay/releases) · [源码](https://github.com/Roylyl/WinPlay) |
 | MacPlay | 在Mac上通过USB或Wi-Fi使用CarPlay，可切换音频输出设备、调整画面分辨率。 | [下载](https://github.com/Roylyl/MacPlay/releases) · [源码](https://github.com/Roylyl/MacPlay) |
 
-[其他项目](https://roylyl.github.io/other-projects.html)收录了以下工具和实验。
+[其他项目](https://roylyl.top/other-projects)收录了以下工具和实验。
 
-- [SoundTest](https://github.com/Roylyl/SoundTest)与[ASRtest](https://github.com/Roylyl/ASRtest)可用同一批录音分别对比声音事件识别、声学场景分类和语音转写模型。
+- [SoundTest](https://github.com/Roylyl/SoundTest)用于测试声音事件识别和声学场景分类模型。
+- [ASRtest](https://github.com/Roylyl/ASRtest)在Apple设备上离线测试语音识别模型，[ASRtestII](https://github.com/Roylyl/ASRtestII)在Android上实时转写中英文录音并区分说话人。
 - [MacDuo](https://github.com/Roylyl/MacDuo)用MacBook的开合角度控制桌面效果。
 - [READMEWriter](https://github.com/Roylyl/READMEWriter)帮助整理项目文档，检查链接、锚点和徽标。
 - [DeerWebTranslator](https://github.com/Roylyl/DeerWebTranslator)为动态网页提供双语翻译，支持在线翻译服务和本地Ollama模型。
-- [《晚渡》](https://roylyl.github.io/other-projects.html#wandu)是一次电脑操作实验。Codex GPT-6 Astra在MacBook上操作FL Studio完成了整首作品，可在线试听或查看[工程与MIDI](https://github.com/Roylyl/Astra-Music)。
+- [《晚渡》](https://roylyl.top/other-projects#wandu)是一次电脑操作实验。Codex GPT-6 Astra在MacBook上操作FL Studio完成了整首作品，可在线试听或查看[工程与MIDI](https://github.com/Roylyl/Astra-Music)。
 
 ## 浏览作品集
 
-[首页](https://roylyl.github.io/)依次介绍技术方向、实习经历、项目、音乐、社交媒体和联系方式。实习经历涵盖雷鸟创新、康通电子、深圳科创学院和印梦科技。[产品与创业理念](https://roylyl.github.io/philosophy.html)记录了我如何判断产品需求、选择技术方案和验证原型。
+[首页](https://roylyl.top/)依次介绍技术方向、实习经历、项目、音乐、社交媒体和联系方式。实习经历涵盖雷鸟创新、康通电子、深圳科创学院和印梦科技。[产品与创业理念](https://roylyl.top/philosophy)记录了我如何判断产品需求、选择技术方案和验证原型。
 
 - 首页和四个详情页都支持简体中文、繁體中文和English。顶部导航随滚动高亮当前章节，窄屏下可展开目录。
 - 首页展示GitHub公开项目的累计下载量、Star总数和粉丝数。WinPlay、MacPlay和MacDuo各自提供下载量与Star徽标。
@@ -52,9 +53,9 @@
 
 首页的简历入口随界面语言切换，也可以直接选择对应语言的PDF。
 
-[简体中文](https://roylyl.github.io/assets/罗宇伦_简历.pdf) · [繁體中文](https://roylyl.github.io/assets/羅宇倫_履歷.pdf) · [English](https://roylyl.github.io/assets/Roy%20Luo_Resume.pdf)
+[简体中文](https://roylyl.top/assets/罗宇伦_简历.pdf) · [繁體中文](https://roylyl.top/assets/羅宇倫_履歷.pdf) · [English](https://roylyl.top/assets/Roy%20Luo_Resume.pdf)
 
-[发送邮件至Roylyl0938@gmail.com](mailto:Roylyl0938@gmail.com) · [GitHub](https://github.com/Roylyl) · [社交账号与二维码](https://roylyl.github.io/#social)
+[发送邮件至Roylyl0938@gmail.com](mailto:Roylyl0938@gmail.com) · [GitHub](https://github.com/Roylyl) · [社交账号与二维码](https://roylyl.top/#social)
 
 ## 本地预览
 

@@ -1,5 +1,5 @@
 (() => {
-  const pages = new Set(['/', '/index.html', '/soundshare.html', '/ultrasonic.html', '/philosophy.html', '/other-projects.html']);
+  const { paths, cleanPath } = window.siteRoutes;
   const pendingKey = 'roylyl.navigation-target';
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
   const scrollTarget = (hash, smooth = true) => {
@@ -61,9 +61,11 @@
     const link = event.target.closest('a[href]');
     if (!link || event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || link.target || link.hasAttribute('download')) return;
     const url = new URL(link.href, location.href);
-    if (url.origin !== location.origin || !pages.has(url.pathname) || !url.hash) return;
+    if (url.origin !== location.origin || !url.hash) return;
+    url.pathname = cleanPath(url.pathname);
+    if (!paths.includes(url.pathname)) return;
     event.preventDefault();
-    if (url.pathname === location.pathname || (['/', '/index.html'].includes(url.pathname) && ['/', '/index.html'].includes(location.pathname))) {
+    if (url.pathname === location.pathname) {
       scrollTarget(url.hash);
     } else {
       try { sessionStorage.setItem(pendingKey, JSON.stringify({ path: url.pathname, hash: url.hash })); } catch (_) {}

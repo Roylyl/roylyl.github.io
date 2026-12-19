@@ -1,5 +1,6 @@
 (() => {
-  const paths = ['/index.html', '/soundshare.html', '/ultrasonic.html', '/philosophy.html', '/other-projects.html'];
+  const { paths } = window.siteRoutes;
+  const isPage = url => paths.includes(new URL(url).pathname);
   const resourceTypes = /\.(?:html|css|js|png|jpe?g|webp|gif|svg|avif|ico|woff2?)(?:$|\?)/i;
   let controller, generation = 0;
   const done = new Set();
@@ -16,7 +17,7 @@
     if (done.has(url)) return manifests.get(url) || null;
     const response = await fetch(url, { cache: 'force-cache', priority: 'low', signal });
     if (!response.ok) return null;
-    const text = /\.(html|css)(?:$|\?)/i.test(url) ? await response.text() : (await response.arrayBuffer(), null);
+    const text = (isPage(url) || /\.css(?:$|\?)/i.test(url)) ? await response.text() : (await response.arrayBuffer(), null);
     done.add(url); if (text) manifests.set(url, text); return text;
   }
   async function activate(doc) {
@@ -49,7 +50,7 @@
       // An unresolved current image must not compete with background transfers.
       if ([...doc.images].some(img => (img.getAttribute('src') || img.getAttribute('srcset')) && !img.complete)) { doc.documentElement.dataset.preloadState = 'waiting-images'; return; }
       doc.documentElement.dataset.preloadState = 'loading';
-      const current = doc.location.pathname === '/' ? '/index.html' : doc.location.pathname;
+      const current = doc.location.pathname;
       const queue = paths.filter(path => path !== current).map(path => new URL(path, location.origin).href);
       const queued = new Set(queue);
       const enqueue = url => { if (url && !queued.has(url) && !done.has(url)) { queued.add(url); queue.push(url); } };
@@ -59,13 +60,16 @@
         let text;
         try { text = await fetchResource(url, signal); } catch (error) { if (signal.aborted) return; continue; }
         if (!text) continue;
-        if (/\.html(?:$|\?)/i.test(url)) {
+        if (isPage(url)) {
           // Template parsing is inert: scripts, audio and third-party players never run.
           const template = document.createElement('template'); template.innerHTML = text;
           template.content.querySelectorAll('script[src],link[rel="stylesheet"][href],img[src]').forEach(el => enqueue(urlFor(el.getAttribute('src') || el.getAttribute('href'), url)));
           template.content.querySelectorAll('img[srcset],source[srcset]').forEach(el => el.getAttribute('srcset').split(',').forEach(candidate => enqueue(urlFor(candidate.trim().split(/\s+/)[0], url))));
-          if (!new URL(url).search) {
-            const embedded = new URL(url); embedded.searchParams.set('embedded', '1'); embedded.searchParams.set('nav-version', window.siteNavigationVersion || '20261007-1'); enqueue(embedded.href);
+          const embedded = new URL(url);
+          if (!embedded.search && embedded.pathname !== '/') {
+            embedded.searchParams.set('embedded', '1');
+            embedded.searchParams.set('nav-version', window.siteNavigationVersion);
+            enqueue(embedded.href);
           }
         } else {
           for (const match of text.matchAll(/url\(\s*['"]?([^)'"\s]+)['"]?\s*\)/g)) enqueue(urlFor(match[1], url));

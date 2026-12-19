@@ -1,7 +1,8 @@
 (() => {
   const STORAGE_KEY = 'roylyl.site.language';
   // The shell changes its URL while this document remains the home page.
-  const documentPage = location.pathname.split('/').pop() || 'index.html';
+  const pageKey = (pathname) => pathname.split('/').pop().replace(/\.html$/, '') || 'index';
+  const documentPage = pageKey(location.pathname);
   const normalize = (value) => String(value || '').replace(/\s+/g, ' ').trim();
 
   const cn = {
@@ -1324,9 +1325,9 @@
     "Test sound-event detection and acoustic-scene classification models on iPhone/iPad, with audio recording, batch WAV tests and event timelines."
   ],
   [
-    "本地语音识别测试",
-    "本機語音識別測試",
-    "Local speech recognition testing"
+    "端侧语音识别测试与转写",
+    "端側語音識別測試與轉寫",
+    "On-device speech recognition testing and transcription"
   ],
   [
     "在iPhone/iPad对比多种语音识别模型，支持流式识别、文件转写和批量WAV测试。",
@@ -1448,9 +1449,9 @@
     "Part of an on-device audio testing platform with ASRtest, integrating six groups of sound-event and acoustic-scene models. Supports recording, batch WAV tests and logging, with EfficientAT adapted to ONNX, Accelerate preprocessing and consistency checks against the PyTorch reference."
   ],
   [
-    "与SoundTest共用音频测试思路，集成8组ASR模型，支持流式/非流式识别及最多100份WAV批测。解决原生运行库链接与符号冲突，将Fun-ASR-Nano封装为独立XCFramework/C接口。",
-    "與SoundTest共用音頻測試思路，整合8組ASR模型，支援串流/非串流識別及最多100份WAV批測。解決原生執行庫連結與符號衝突，將Fun-ASR-Nano封裝為獨立XCFramework/C介面。",
-    "Complements SoundTest with eight ASR model groups, streaming and non-streaming recognition, and batches of up to 100 WAV files. Resolved native-library linking and symbol conflicts, and packaged Fun-ASR-Nano as a standalone XCFramework with a C interface."
+    "ASRtest在iPhone、iPad和Apple Watch上离线测试8组语音识别模型，支持流式识别和WAV批测。ASRtestII在Android上实时转写中英文录音，支持热词和说话人区分，可选用云端模型校对并生成摘要。",
+    "ASRtest在iPhone、iPad和Apple Watch上離線測試8組語音辨識模型，支援串流辨識和WAV批次測試。ASRtestII在Android上即時轉錄中英文錄音，支援熱詞和說話者區分，可選用雲端模型校對並產生摘要。",
+    "ASRtest benchmarks eight groups of speech recognition models offline on iPhone, iPad and Apple Watch, with streaming recognition and batch WAV tests. ASRtestII transcribes Mandarin and English in real time on Android, supports custom vocabulary and speaker labels, and can use a cloud model to proofread and summarize transcripts."
   ],
   [
     "Chrome双语翻译扩展，支持多供应商API与Ollama，处理动态网页、缓存去重与失败重试。设计参考KISS Translator与TWP。",
@@ -1488,11 +1489,11 @@
   ].forEach(([source, traditional, english]) => { cn[source] = source; tw[source] = traditional; en[source] = english; });
 
   const pageTitles = {
-    'other-projects.html': { 'zh-CN': '工程工具与软件项目 · 罗宇伦Roy Luo', 'zh-TW': '工程工具與軟件項目 · 羅宇倫Roy Luo', en: 'Engineering Tools & Software · Roy Luo' },
-    'index.html': { 'zh-CN': '罗宇伦Roy Luo', 'zh-TW': '羅宇倫Roy Luo', en: 'Roy Luo · Engineering Portfolio' },
-    'soundshare.html': { 'zh-CN': '音享贴 · LENGHE SoundShare', 'zh-TW': '音享貼 · LENGHE SoundShare', en: 'LENGHE SoundShare · Roy Luo' },
-    'ultrasonic.html': { 'zh-CN': '超声波定向扬声器 · Roy Luo', 'zh-TW': '超聲波定向揚聲器 · Roy Luo', en: 'Ultrasonic Directional Speaker · Roy Luo' },
-    'philosophy.html': { 'zh-CN': '产品与创业理念 · 罗宇伦Roy Luo', 'zh-TW': '產品與創業理念 · 羅宇倫Roy Luo', en: 'Product Development & Entrepreneurship · Roy Luo' }
+    'other-projects': { 'zh-CN': '工程工具与软件项目 · 罗宇伦Roy Luo', 'zh-TW': '工程工具與軟件項目 · 羅宇倫Roy Luo', en: 'Engineering Tools & Software · Roy Luo' },
+    'index': { 'zh-CN': '罗宇伦Roy Luo', 'zh-TW': '羅宇倫Roy Luo', en: 'Roy Luo · Engineering Portfolio' },
+    'soundshare': { 'zh-CN': '音享贴 · LENGHE SoundShare', 'zh-TW': '音享貼 · LENGHE SoundShare', en: 'LENGHE SoundShare · Roy Luo' },
+    'ultrasonic': { 'zh-CN': '超声波定向扬声器 · Roy Luo', 'zh-TW': '超聲波定向揚聲器 · Roy Luo', en: 'Ultrasonic Directional Speaker · Roy Luo' },
+    'philosophy': { 'zh-CN': '产品与创业理念 · 罗宇伦Roy Luo', 'zh-TW': '產品與創業理念 · 羅宇倫Roy Luo', en: 'Product Development & Entrepreneurship · Roy Luo' }
   };
 
   const labels = {
@@ -1531,8 +1532,8 @@
 
   function pageTitle(page = documentPage, lang = currentLanguage || detectLanguage()) {
     let key = documentPage;
-    try { key = new URL(page, location.href).pathname.split('/').pop() || 'index.html'; } catch (_) {}
-    const titles = pageTitles[key] || pageTitles['index.html'];
+    try { key = pageKey(new URL(page, location.href).pathname); } catch (_) {}
+    const titles = pageTitles[key] || pageTitles['index'];
     return titles[lang] || titles['zh-CN'];
   }
 

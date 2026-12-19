@@ -1,11 +1,21 @@
 (() => {
-  window.siteNavigationVersion = '20261015-2';
+  window.siteNavigationVersion = '20261219-1';
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
-  const detailPages = new Set(['/ultrasonic.html', '/soundshare.html', '/philosophy.html', '/other-projects.html']);
-  const isHomeUrl = (url) => ['/', '/index.html'].includes(url.pathname);
+  const detailPages = new Set(['/soundshare', '/ultrasonic', '/philosophy', '/other-projects']);
+  const cleanPath = (path) => {
+    if (path === '/index.html') return '/';
+    const short = path.replace(/\.html$/, '');
+    return detailPages.has(short) ? short : path;
+  };
+  window.siteRoutes = { paths: ['/', ...detailPages], cleanPath };
+  // Keep bookmarks and their section targets without adding a history entry.
+  const initialPath = cleanPath(location.pathname);
+  if (initialPath !== location.pathname) history.replaceState(history.state, '', initialPath + location.search + location.hash);
+  const isHomeUrl = (url) => url.pathname === '/';
   const isDetailUrl = (url) => detailPages.has(url.pathname);
   const publicUrl = (href) => {
     const url = new URL(href, location.href);
+    if (url.origin === location.origin) url.pathname = cleanPath(url.pathname);
     url.searchParams.delete('embedded');
     url.searchParams.delete('nav-version');
     return url;
@@ -76,7 +86,7 @@
     }, 120);
   }
   function updateTitle() {
-    document.title = window.siteLanguage?.pageTitle(activeHref || 'index.html') || homeTitle;
+    document.title = window.siteLanguage?.pageTitle(activeHref || '/') || homeTitle;
     if (frame) frame.title = document.title;
     if (pendingRequest?.showFeedback) renderLoading(pendingRequest);
   }
