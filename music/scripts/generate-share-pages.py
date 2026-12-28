@@ -10,7 +10,7 @@ from urllib.parse import quote
 
 MUSIC_SITE = Path(__file__).resolve().parents[1]
 MUSIC_SOURCE = Path(os.environ.get("ROYLYL_MUSIC_REPO", MUSIC_SITE.parents[1] / "Music"))
-PUBLIC_ROOT = "https://roylyl.github.io/music/"
+PUBLIC_ROOT = "https://roylyl.top/music/"
 RESOURCE_VERSION = "20261105-web-97"
 TEMPLATE = Template((Path(__file__).parent / "share-template.html").read_text(encoding="utf-8"))
 
@@ -35,7 +35,7 @@ def page(track, image_path):
         title=escape(f'{track["title"]}－{track["artist"]}'),
         name=escape(track["title"]), artist=escape(track["artist"]), album=escape(track["album"]),
         description=escape(f'{track["artist"]}｜{track["album"]}｜Roylyl Music'),
-        canonical=PUBLIC_ROOT + "share/" + song_id + ".html", image=image,
+        canonical=PUBLIC_ROOT + "share/" + song_id, image=image,
         image_type={".webp": "image/webp", ".png": "image/png"}.get(image_path.suffix.lower(), "image/jpeg"),
         listen="../?track=" + song_id + "&amp;full=1&amp;autoplay=1", resource_version=RESOURCE_VERSION,
     )

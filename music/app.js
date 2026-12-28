@@ -1,6 +1,6 @@
 'use strict';
 (() => {
-  const APP_VERSION='20261116-web-109', SHELL_VERSION='roylyl-music-shell-20261116-109';
+  const APP_VERSION='20261228-web-110', SHELL_VERSION='roylyl-music-shell-20261228-110';
   const ROOT = 'https://raw.githubusercontent.com/Roylyl/Music/main/';
   const $ = id => document.getElementById(id);
   const desktopShell=!window.musicMobileShell;
@@ -769,17 +769,18 @@
     positionTrackMenu();
     $('share-track').focus({preventScroll:true});
   }
-  function trackShareData(t) {
-    const id=encodeURIComponent(t.id),root='https://roylyl.github.io/music/';
-    const link=window.RoylylMusicShareIds?.has(t.id)?`${root}share/${id}.html`:`${root}?track=${id}&full=1`;
-    return {title:`${t.title}－${t.artist}`,text:`${t.artist}｜${t.album}｜Roylyl Music`,url:link};
+  function trackShareUrl(t) {
+    // Match the generator's path encoding, including parentheses in song IDs.
+    const id=encodeURIComponent(t.id).replace(/[!'()*]/g,c=>'%'+c.charCodeAt(0).toString(16).toUpperCase());
+    const root='https://roylyl.top/music/';
+    return window.RoylylMusicShareIds?.has(t.id)?`${root}share/${id}`:`${root}?track=${id}&full=1`;
   }
   async function shareTrack(t,notify=message=>status(message)) {
     if (!t) return;
-    const data=trackShareData(t),link=data.url;
-    if(nativeCall('share',link,data.title))return;
+    const link=trackShareUrl(t);
+    if(nativeCall('share',link))return;
     if (navigator.share) {
-      try { await navigator.share(data); return; }
+      try { await navigator.share({url:link}); return; }
       catch (error) { if (error.name === 'AbortError') return; }
     }
     try { await copyText(link); notify('分享链接已复制'); }

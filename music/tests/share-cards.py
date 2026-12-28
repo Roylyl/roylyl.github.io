@@ -10,7 +10,7 @@ from pathlib import Path, PurePosixPath
 from urllib.parse import quote, unquote, urlsplit
 
 SITE = Path(__file__).resolve().parents[1]
-ROOT = 'https://roylyl.github.io/music/'
+ROOT = 'https://roylyl.top/music/'
 MEDIA = 'https://raw.githubusercontent.com/Roylyl/Music/main/'
 UA = 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Mobile/15E148 MicroMessenger/8.0'
 
@@ -41,7 +41,7 @@ class Card(HTMLParser):
 def check(track, html):
     card = Card()
     card.feed(html)
-    url = ROOT + 'share/' + quote(track['id'], safe='') + '.html'
+    url = ROOT + 'share/' + quote(track['id'], safe='')
     title = track['title'] + '－' + track['artist']
     description = '｜'.join((track['artist'], track['album'], 'Roylyl Music'))
     image, = card.fields['og:image']
@@ -70,7 +70,7 @@ def audit(live):
 
     def page(track):
         name = track['id'] + '.html'
-        raw = fetch(ROOT + 'share/' + quote(name, safe='')) if live else (SITE / 'share' / name).read_bytes()
+        raw = fetch(ROOT + 'share/' + quote(track['id'], safe='')) if live else (SITE / 'share' / name).read_bytes()
         return check(track, raw.decode('utf-8'))
 
     def image(url):
