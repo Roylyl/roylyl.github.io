@@ -16,23 +16,28 @@
 <p align="center">
   <a href="https://roylyl.top/">访问主页</a> ·
   <a href="#代表项目">代表项目</a> ·
+  <a href="https://roylyl.top/soundshare">音享贴</a> ·
   <a href="https://roylyl.top/other-projects">其他项目</a> ·
   <a href="#简历与联系">简历与联系</a> ·
   <a href="#本地预览">本地预览</a>
 </p>
 
-我在湖南农业大学卓越工程师学院学习智能科学与技术。作为Desk Park乐队的吉他手，我在排练和演出中经常接触音响与监听设备。做音频产品时，我也关心一些具体的使用问题，比如两个人能否用各自的蓝牙耳机一起看电影，声音能否只传向需要听到它的方向。
+我在湖南农业大学卓越工程师学院学习智能科学与技术，也是Desk Park乐队的吉他手。平时在排练和演出中接触音响与监听设备，自己也动手做音频产品。
+
+两个人用同一台电脑看比赛，能不能各戴自己的耳机，都听到完整的立体声，还能各自调音量？这是我做[音享贴](https://roylyl.top/soundshare)的出发点。我独立完成了硬件设计、嵌入式固件和多端控制应用开发，并完成了原型联调。
 
 ## 代表项目
 
 | 项目 | 用途 | 入口 |
 | --- | --- | --- |
-| 音享贴 · LENGHE SoundShare | 让两副蓝牙耳机共享同一音源，支持独立音量、声道分配和延迟校准。 | [原型与使用场景](https://roylyl.top/soundshare) |
+| 音享贴 · LENGHE SoundShare<br>独立全栈开发 · V2.1.0-Beta | 将手机或电脑的声音分享给两副蓝牙耳机，音量各自调节。也能让两台不同品牌的蓝牙音箱联播，支持音量同步和出声时差微调。 | [使用场景与双路控制演示](https://roylyl.top/soundshare) |
 | 超声波定向扬声器 | 用ESP32接收蓝牙音频，通过40kHz超声调制和换能器阵列实现定向发声。 | [样机与工程过程](https://roylyl.top/ultrasonic) |
 | WinPlay | 在Windows上操作iPhone的CarPlay界面，支持USB直连、电脑热点和局域网连接。 | [下载](https://github.com/Roylyl/WinPlay/releases) · [源码](https://github.com/Roylyl/WinPlay) |
 | MacPlay | 在Mac上通过USB或Wi-Fi使用CarPlay，可切换音频输出设备、调整画面分辨率。 | [下载](https://github.com/Roylyl/MacPlay/releases) · [源码](https://github.com/Roylyl/MacPlay) |
 
-[其他项目](https://roylyl.top/other-projects)收录了以下工具和实验。
+## 其他项目
+
+[工程工具与软件项目](https://roylyl.top/other-projects)收录了以下工具和实验。
 
 - [SoundTest](https://github.com/Roylyl/SoundTest)用于测试声音事件识别和声学场景分类模型。
 - [ASRtest](https://github.com/Roylyl/ASRtest)在Apple设备上离线测试语音识别模型，[ASRtestII](https://github.com/Roylyl/ASRtestII)在Android上实时转写中英文录音并区分说话人。
@@ -46,6 +51,7 @@
 [首页](https://roylyl.top/)依次介绍技术方向、实习经历、项目、音乐、社交媒体和联系方式。实习经历涵盖雷鸟创新、康通电子、深圳科创学院和印梦科技。[产品与创业理念](https://roylyl.top/philosophy)记录了我如何判断产品需求、选择技术方案和验证原型。
 
 - 首页和四个详情页都支持简体中文、繁體中文和English。顶部导航随滚动高亮当前章节，窄屏下可展开目录。
+- 在[音享贴](https://roylyl.top/soundshare)页面点击“试试双路控制”，拖动任一滑块，再打开“音量同步”比较两种操作。演示只改变页面上的数值，不会调整设备音量。
 - 首页展示GitHub公开项目的累计下载量、Star总数和粉丝数。WinPlay、MacPlay和MacDuo各自提供下载量与Star徽标。
 - 图片加载失败时可重试。演出视频按访问地区选择哔哩哔哩或YouTube，播放视频或试听《晚渡》时会暂停背景音乐。
 
@@ -75,6 +81,7 @@ Windows可将最后一行换成`py -3 scripts/preview.py 8000`。打开[本地�
 | --- | --- |
 | 首页文案、实习经历、项目卡片、音乐和联系方式 | [index.html](index.html) |
 | 四个详情页 | [音享贴](soundshare.html) · [超声波定向扬声器](ultrasonic.html) · [其他项目](other-projects.html) · [产品与创业理念](philosophy.html) |
+| 音享贴页面布局与双路音量演示 | [soundshare.css](soundshare.css) · [soundshare.js](soundshare.js) |
 | 三语文案、简历下载与本地素材 | [i18n.js](i18n.js) · [assets/](assets/) |
 | 首页布局、通用卡片与导航玻璃效果 | [style.css](style.css) · [portfolio-cards.css](portfolio-cards.css) · [nav-liquid-glass.css](nav-liquid-glass.css) · [nav-liquid-glass.js](nav-liquid-glass.js) |
 | 章节高亮、跨页导航与后台预加载 | [nav-scroll.js](nav-scroll.js) · [continuous-navigation.js](continuous-navigation.js) · [site-preload.js](site-preload.js) |
