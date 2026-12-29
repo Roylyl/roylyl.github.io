@@ -25,7 +25,6 @@
     'SHORT TERM': '短期', 'MID TERM': '中期', 'LONG TERM': '长期', 'WORKING PRINCIPLE': '工作原则',
     'CURRENT EXPERIENCE': '当前经历', 'INTERNSHIP EXPERIENCE': '实习经历', 'HARDWARE & MARKET RESEARCH': '硬件与市场调研', 'MARKET RESEARCH INTERNSHIP': '市场调研实习', 'HARDWARE INTERNSHIP': '硬件部实习', 'AI AUDIO ALGORITHM INTERNSHIP': 'AI音频算法实习', 'FIRST PCB VALIDATED': '首版PCB已验证',
     'ENGINEERING STATUS': '工程状态', 'VERIFIED': '已验证', 'IMPLEMENTED': '已实现', 'DEVELOPED': '已开发', 'DESIGNED': '已完成设计',
-    'SYSTEM ARCHITECTURE': '系统架构', 'SOURCE': '音源', 'A BOARD': 'A板',
     'Prototype Status': '原型状态', 'CONCEPT FORM · ENGINEERING PROJECT BELOW': '概念形态 · 工程过程见下文',
     '01 · BUILD': '01 · 搭建', '02 · DEBUG': '02 · 调试', '03 · VALIDATE': '03 · 验证'
   };
@@ -98,7 +97,6 @@
     '音享贴': '音享貼', '返回主页': '返回首頁', '查看多端UI': '查看多端UI',
     '一个面向跨生态多人蓝牙音频共享的轻量化中继设备概念。核心目标是让用户在不更换现有蓝牙设备的前提下，低成本完成多人同步听音与可视化控制。': '一個面向跨生態多人藍牙音頻共享的輕量化中繼設備概念。核心目標是讓用戶在不更換現有藍牙設備的前提下，以較低成本完成多人同步聽音與視覺化控制。',
     '它不是替代现有设备，而是打通设备之间的壁垒。': '它不是取代現有設備，而是打通設備之間的壁壘。',
-    '音享贴围绕“音源终端 — 音享贴中继 — 多终端播放设备”的架构工作，强调跨品牌兼容、手动可视化校准与多设备独立控制。': '音享貼圍繞「音源終端 — 音享貼中繼 — 多終端播放設備」的架構工作，強調跨品牌相容、手動視覺化校準與多設備獨立控制。',
     '跨生态共享': '跨生態共享', '连接手机或平板作为音源，再同步分发到多台蓝牙耳机或音箱。': '連接手機或平板作為音源，再同步分發到多台藍牙耳機或音箱。',
     '磁吸轻量形态': '磁吸輕量形態', '以轻量化硬件中继的思路切入，强调便携、低门槛与快速落地。': '以輕量化硬件中繼的思路切入，強調便攜、低門檻與快速落地。',
     '手动毫秒级校准': '手動毫秒級校準', '通过可视化延迟调节解决不同设备的固有播放时差，适配民用场景。': '透過視覺化延遲調節解決不同設備的固有播放時差，適配日常使用場景。',
@@ -160,22 +158,16 @@
     '面向跨生态多人蓝牙音频共享的轻量化硬件中继。首版PCB已完成并通过板级功能验证，硬件原型可稳定与移动设备建立连接。': '面向跨生態多人藍牙音頻共享的輕量化硬件中繼。首版PCB已完成並通過板級功能驗證，硬件原型可穩定與流動裝置建立連接。',
     '硬件原型/嵌入式与产品设计': '硬件原型/嵌入式及產品設計', '首版PCB已验证': '首版PCB已驗證', '双A2DP · 多设备同步': '雙A2DP · 多裝置同步',
     '查看工程验证': '查看工程驗證',
-    '音享贴围绕“音源终端 — 蓝牙中继 — 多播放终端”的架构工作，通过BLE承载控制与状态、I²S分发PCM音频，并由两个播放节点分别建立A2DP输出链路。': '音享貼圍繞「音源終端 — 藍牙中繼 — 多播放終端」的架構運作，透過BLE承載控制與狀態、I²S分發PCM音頻，並由兩個播放節點分別建立A2DP輸出鏈路。',
     '以手机或平板作为音源，将音频分发到两台独立蓝牙播放设备。': '以手機或平板作為音源，將音頻分發到兩台獨立藍牙播放裝置。',
     '可视化延迟校准': '可視化延遲校準', '通过独立音量、声道与延迟调节，应对不同播放设备之间的状态与时差。': '透過獨立音量、聲道與延遲調節，處理不同播放裝置之間的狀態與時差。',
     '完成iPad、iPhone、Android、微信小程序与Apple Watch的交互方案。': '完成iPad、iPhone、Android、微信小程式與Apple Watch的互動方案。',
     '从产品设想到可验证的硬件原型。': '從產品設想到可驗證的硬件原型。',
-    '项目已完成首版PCB设计、打样、焊接调试与板级功能验证。当前工程采用A、B1、B2三板架构，把手机侧音频接收、控制链路与两路蓝牙播放输出拆分处理。': '項目已完成首版PCB設計、打樣、焊接調試與板級功能驗證。目前工程採用A、B1、B2三板架構，把手機側音頻接收、控制鏈路與兩路藍牙播放輸出拆分處理。',
     'PCB与板级验证': 'PCB與板級驗證', '完成首版PCB设计、打样、焊接调试及板级功能验证，硬件原型可稳定连接移动设备。': '完成首版PCB設計、打樣、焊接調試及板級功能驗證，硬件原型可穩定連接流動裝置。',
     '双路音频与同步': '雙路音頻與同步', '完成双A2DP、多设备同步及延迟调节，并将独立音量与声道控制纳入系统逻辑。': '完成雙A2DP、多裝置同步及延遲調節，並將獨立音量與聲道控制納入系統邏輯。',
     'iOS与Android控制应用': 'iOS與Android控制應用', '面向当前硬件原型开发iOS与Android App，围绕BLE设备发现、连接控制、状态展示与配置建立移动端控制体系。': '面向目前硬件原型開發iOS與Android App，圍繞BLE裝置發現、連接控制、狀態展示與配置建立流動端控制體系。',
     '五端交互体系': '五端互動體系', '完成iPhone、iPad、Android、微信小程序与Apple Watch交互设计，覆盖连接、校准、异常反馈与配置。': '完成iPhone、iPad、Android、微信小程式與Apple Watch互動設計，涵蓋連接、校準、異常反饋與配置。',
-    '控制链路与音频链路分离。': '控制鏈路與音頻鏈路分離。', 'BLE负责控制与状态；音频由A板接收后，经I²S向B1/B2分发PCM，再由两个节点分别输出到蓝牙播放设备。': 'BLE負責控制與狀態；音頻由A板接收後，經I²S向B1/B2分發PCM，再由兩個節點分別輸出到藍牙播放裝置。',
-    '移动设备': '流動裝置', 'A2DP音频输入': 'A2DP音頻輸入', 'ESP32中继': 'ESP32中繼', 'BLE控制 · PCM缓冲 · I²S Master': 'BLE控制 · PCM緩衝 · I²S Master',
-    '播放节点1': '播放節點1', '播放节点2': '播放節點2',
     '工程状态说明：': '工程狀態說明：', '本页区分已验证硬件、已实现功能与已完成交互设计；其他平台仍需持续进行真机覆盖和长期稳定性测试。': '本頁區分已驗證硬件、已實現功能與已完成互動設計；其他平台仍需持續進行真機覆蓋和長期穩定性測試。',
     '从硬件原型到更完整的产品验证，继续推进。': '從硬件原型到更完整的產品驗證，繼續推進。',
-    'SoundShare已从交互设想推进到首版PCB与硬件功能验证，并建立三板音频架构和多端控制体系。下一阶段将围绕平台覆盖、长期稳定性与产品化细节继续验证。': 'SoundShare已從互動設想推進到首版PCB與硬件功能驗證，並建立三板音頻架構和多端控制體系。下一階段將圍繞平台覆蓋、長期穩定性與產品化細節繼續驗證。',
 
     '负责整体推进、任务分工与展示沟通，并协同完成硬件系统搭建、蓝牙音频功能验证与样机调试。': '負責整體推進、任務分工與展示溝通，並協同完成硬件系統搭建、藍牙音頻功能驗證與樣機調試。',
     '统筹超声波定向扬声器系统搭建与样机实现': '統籌超聲波定向揚聲器系統搭建與樣機實現', '完成样机组装、功能测试与现场联调': '完成樣機組裝、功能測試與現場聯調',
@@ -186,7 +178,6 @@
     '验证': '驗證', '面向真实展示场景完成功能测试、现场联调并交付第一代可运行Demo。': '面向真實展示場景完成功能測試、現場聯調並交付第一代可運行Demo。',
     'CURRENT EXPERIENCE': '目前經歷', 'INTERNSHIP EXPERIENCE': '實習經歷', 'HARDWARE & MARKET RESEARCH': '硬件與市場調研', 'MARKET RESEARCH INTERNSHIP': '市場調研實習', 'HARDWARE INTERNSHIP': '硬件部實習', 'FIRST PCB VALIDATED': '首版PCB已驗證',
     'ENGINEERING STATUS': '工程狀態', 'VERIFIED': '已驗證', 'IMPLEMENTED': '已實現', 'DEVELOPED': '已開發', 'DESIGNED': '已完成設計',
-    'SYSTEM ARCHITECTURE': '系統架構', 'SOURCE': '音源', 'A BOARD': 'A板',
     'Prototype Status': '原型狀態', 'CONCEPT FORM · ENGINEERING PROJECT BELOW': '概念形態 · 工程過程見下文',
     '01 · BUILD': '01 · 搭建', '02 · DEBUG': '02 · 調試', '03 · VALIDATE': '03 · 驗證',
     '罗宇伦证件照头像': '羅宇倫證件照頭像', '核心技术': '核心技術', '罗宇伦个人照片': '羅宇倫個人照片',
@@ -194,7 +185,7 @@
     'Desk Park音乐工作室标识': 'Desk Park音樂工作室標識', 'Desk Park舞台演出照片': 'Desk Park舞台演出照片', '罗宇伦舞台吉他演出照片': '羅宇倫舞台結他演出照片',
     '忧书Cover黄贯中': '憂書Cover黃貫中', '《梦幻丽莎发廊》Cover五条人': '《夢幻麗莎髮廊》Cover五條人',
     '上一组二维码': '上一組二維碼', '下一组二维码': '下一組二維碼', '微信二维码': '微信二維碼', 'Instagram二维码': 'Instagram二維碼', '抖音二维码': '抖音二維碼', 'WhatsApp二维码': 'WhatsApp二維碼',
-    '音享贴图标': '音享貼圖標', 'SoundShare三板音频与控制架构': 'SoundShare三板音頻與控制架構',
+    '音享贴图标': '音享貼圖標',
     '音享贴iPad UI': '音享貼iPad UI', '音享贴iPhone UI': '音享貼iPhone UI', '音享贴Android UI': '音享貼Android UI', '音享贴微信小程序UI': '音享貼微信小程式UI',
     '音享贴Apple Watch音量界面': '音享貼Apple Watch音量介面', '音享贴Apple Watch延迟界面': '音享貼Apple Watch延遲介面',
     '超声波定向扬声器图标': '超聲波定向揚聲器圖標', '超声波定向扬声器工程闭环': '超聲波定向揚聲器工程閉環',
@@ -259,7 +250,6 @@
     '音享贴': 'LENGHE SoundShare', '一个面向跨生态多人蓝牙音频共享的轻量化中继设备概念。核心目标是让用户在不更换现有蓝牙设备的前提下，低成本完成多人同步听音与可视化控制。': 'A lightweight relay concept for cross-ecosystem multi-user Bluetooth audio sharing. The goal is to enable synchronized listening and visual control without forcing users to replace their existing Bluetooth devices.',
     '查看多端UI': 'Explore multi-device UI', '返回主页': 'Back to home',
     '它不是替代现有设备，而是打通设备之间的壁垒。': 'Helping the devices you already own work together.',
-    '音享贴围绕“音源终端 — 音享贴中继 — 多终端播放设备”的架构工作，强调跨品牌兼容、手动可视化校准与多设备独立控制。': 'SoundShare follows a source → relay → multi-output architecture, emphasizing cross-brand compatibility, visual manual calibration, and independent control of multiple devices.',
     '跨生态共享': 'Cross-ecosystem sharing', '连接手机或平板作为音源，再同步分发到多台蓝牙耳机或音箱。': 'Use a phone or tablet as the source and distribute audio to multiple Bluetooth headphones or speakers.',
     '磁吸轻量形态': 'Lightweight magnetic design', '以轻量化硬件中继的思路切入，强调便携、低门槛与快速落地。': 'A lightweight hardware relay concept focused on portability, low friction, and rapid deployment.',
     '手动毫秒级校准': 'Millisecond-level timing adjustment', '通过可视化延迟调节解决不同设备的固有播放时差，适配民用场景。': 'Visual delay adjustment compensates for the inherent playback differences between consumer devices.',
@@ -321,22 +311,16 @@
     '面向跨生态多人蓝牙音频共享的轻量化硬件中继。首版PCB已完成并通过板级功能验证，硬件原型可稳定与移动设备建立连接。': 'A lightweight hardware relay for cross-ecosystem multi-user Bluetooth audio sharing. The first PCB has passed board-level functional validation, with stable mobile-device connectivity demonstrated during bring-up.',
     '硬件原型/嵌入式与产品设计': 'Hardware Prototype/Embedded & Product Design', '首版PCB已验证': 'First PCB validated', '双A2DP · 多设备同步': 'Dual A2DP · Multi-device sync',
     '查看工程验证': 'View engineering validation',
-    '音享贴围绕“音源终端 — 蓝牙中继 — 多播放终端”的架构工作，通过BLE承载控制与状态、I²S分发PCM音频，并由两个播放节点分别建立A2DP输出链路。': 'SoundShare uses a source-device → Bluetooth-relay → multiple-playback-device architecture. BLE carries control and status, I²S distributes PCM audio, and two playback nodes establish separate A2DP output links.',
     '以手机或平板作为音源，将音频分发到两台独立蓝牙播放设备。': 'Use a phone or tablet as the source and distribute audio to two independent Bluetooth playback devices.',
     '可视化延迟校准': 'Visual delay calibration', '通过独立音量、声道与延迟调节，应对不同播放设备之间的状态与时差。': 'Independent volume, channel, and delay controls address status and timing differences between playback devices.',
     '完成iPad、iPhone、Android、微信小程序与Apple Watch的交互方案。': 'Designed interaction flows for iPad, iPhone, Android, WeChat Mini Program, and Apple Watch.',
     '从产品设想到可验证的硬件原型。': 'From product idea to a validated hardware prototype.',
-    '项目已完成首版PCB设计、打样、焊接调试与板级功能验证。当前工程采用A、B1、B2三板架构，把手机侧音频接收、控制链路与两路蓝牙播放输出拆分处理。': 'The first PCB has been designed, fabricated, soldered, debugged, and validated at board level. The current A/B1/B2 three-board architecture separates mobile audio reception, the control link, and two Bluetooth playback outputs.',
     'PCB与板级验证': 'PCB & board-level validation', '完成首版PCB设计、打样、焊接调试及板级功能验证，硬件原型可稳定连接移动设备。': 'Designed, fabricated, assembled, debugged, and validated the first PCB, with stable connectivity to mobile devices demonstrated during hardware bring-up.',
     '双路音频与同步': 'Dual-path audio & sync', '完成双A2DP、多设备同步及延迟调节，并将独立音量与声道控制纳入系统逻辑。': 'Implemented dual A2DP, multi-device synchronization, and delay adjustment, with independent volume and channel control integrated into the system logic.',
     'iOS与Android控制应用': 'iOS & Android control apps', '面向当前硬件原型开发iOS与Android App，围绕BLE设备发现、连接控制、状态展示与配置建立移动端控制体系。': 'Developed iOS and Android apps for the current hardware prototype, establishing a BLE-based mobile control system for device discovery, connection control, status display, and configuration.',
     '五端交互体系': 'Five-platform interaction system', '完成iPhone、iPad、Android、微信小程序与Apple Watch交互设计，覆盖连接、校准、异常反馈与配置。': 'Designed iPhone, iPad, Android, WeChat Mini Program, and Apple Watch interfaces covering connection, calibration, exception feedback, and configuration.',
-    '控制链路与音频链路分离。': 'Control and audio paths are separated.', 'BLE负责控制与状态；音频由A板接收后，经I²S向B1/B2分发PCM，再由两个节点分别输出到蓝牙播放设备。': 'BLE handles control and status. Board A receives audio and distributes PCM to B1/B2 over I²S; each node then outputs to a separate Bluetooth playback device.',
-    '移动设备': 'Mobile device', 'A2DP音频输入': 'A2DP audio input', 'ESP32中继': 'ESP32 relay', 'BLE控制 · PCM缓冲 · I²S Master': 'BLE control · PCM buffering · I²S master',
-    '播放节点1': 'Playback node 1', '播放节点2': 'Playback node 2',
     '工程状态说明：': 'Engineering status:', '本页区分已验证硬件、已实现功能与已完成交互设计；其他平台仍需持续进行真机覆盖和长期稳定性测试。': 'This page distinguishes validated hardware, implemented functions, and completed interaction design. Additional platforms still require broader device coverage and long-duration stability testing.',
     '从硬件原型到更完整的产品验证，继续推进。': 'Advancing from hardware prototype to broader product validation.',
-    'SoundShare已从交互设想推进到首版PCB与硬件功能验证，并建立三板音频架构和多端控制体系。下一阶段将围绕平台覆盖、长期稳定性与产品化细节继续验证。': 'SoundShare has progressed from interaction design to first-PCB and hardware functional validation, with a three-board audio architecture and multi-platform control system in place. The next phase focuses on platform coverage, long-duration stability, and productization details.',
 
     '负责整体推进、任务分工与展示沟通，并协同完成硬件系统搭建、蓝牙音频功能验证与样机调试。': 'Led overall execution, task allocation, and presentations, while coordinating hardware-system construction, Bluetooth audio validation, and prototype debugging.',
     '统筹超声波定向扬声器系统搭建与样机实现': 'Coordinated ultrasonic directional speaker system integration and prototype implementation', '完成样机组装、功能测试与现场联调': 'Assembled the prototype and completed functional testing and on-site integration',
@@ -350,7 +334,7 @@
     'Desk Park音乐工作室标识': 'DP Music Studio mark', 'Desk Park舞台演出照片': 'Desk Park live performance', '罗宇伦舞台吉他演出照片': 'Roy Luo performing guitar on stage',
     '忧书Cover黄贯中': 'You Shu · Paul Wong cover', '《梦幻丽莎发廊》Cover五条人': 'Menghuan Lisha Falang · Wu Tiao Ren cover',
     '上一组二维码': 'Previous social QR codes', '下一组二维码': 'Next social QR codes', '微信二维码': 'WeChat QR code', 'Instagram二维码': 'Instagram QR code', '抖音二维码': 'Douyin QR code', 'WhatsApp二维码': 'WhatsApp QR code',
-    '音享贴图标': 'LENGHE SoundShare icon', 'SoundShare三板音频与控制架构': 'SoundShare three-board audio and control architecture',
+    '音享贴图标': 'LENGHE SoundShare icon',
     '音享贴iPad UI': 'SoundShare iPad interface', '音享贴iPhone UI': 'SoundShare iPhone interface', '音享贴Android UI': 'SoundShare Android interface', '音享贴微信小程序UI': 'SoundShare WeChat Mini Program interface',
     '音享贴Apple Watch音量界面': 'SoundShare Apple Watch volume interface', '音享贴Apple Watch延迟界面': 'SoundShare Apple Watch delay interface',
     '超声波定向扬声器图标': 'Ultrasonic directional speaker icon', '超声波定向扬声器工程闭环': 'Ultrasonic directional speaker engineering loop',
@@ -360,7 +344,6 @@
 
   // Approved project additions: keep the original text-node translation flow.
   Object.assign(cn, {
-  "两个人各自拥有耳机，也能更方便地共同收听。音享贴以轻量中继连接已有设备，保留独立调节的选择；已完成首版PCB与板级功能验证，并实现双A2DP、多设备同步及延迟调节。": "两个人各自拥有耳机，也能更方便地共同收听。音享贴以轻量中继连接已有设备，保留独立调节的选择；已完成首版PCB与板级功能验证，并实现双A2DP、多设备同步及延迟调节。",
   "PROJECT 03 · WEB EXTENSION": "项目03 · 浏览器扩展",
   "在原来的页面里，继续阅读。": "在原来的页面里，继续阅读。",
   "浏览器扩展": "浏览器扩展",
@@ -406,7 +389,6 @@
   "测试说明与工程": "测试说明与工程"
 });
   Object.assign(tw, {
-  "两个人各自拥有耳机，也能更方便地共同收听。音享贴以轻量中继连接已有设备，保留独立调节的选择；已完成首版PCB与板级功能验证，并实现双A2DP、多设备同步及延迟调节。": "兩個人各自擁有耳機，也能更方便地共同收聽。音享貼以輕量中繼連接已有設備，保留獨立調節的選擇；已完成首版PCB與板級功能驗證，並實現雙A2DP、多設備同步及延遲調節。",
   "PROJECT 03 · WEB EXTENSION": "項目03 · 瀏覽器擴充功能",
   "在原来的页面里，继续阅读。": "在原來的頁面裡，繼續閱讀。",
   "浏览器扩展": "瀏覽器擴充功能",
@@ -490,7 +472,6 @@
   "继续研究阵列、功耗、结构与持续工作表现，并补充DSP与声场仿真的研究，让改进有可解释的依据。": "繼續研究陣列、功耗、結構與持續工作表現，並補充DSP與聲場模擬的研究，讓改進有可解釋的依據。"
 });
   Object.assign(en, {
-  "两个人各自拥有耳机，也能更方便地共同收听。音享贴以轻量中继连接已有设备，保留独立调节的选择；已完成首版PCB与板级功能验证，并实现双A2DP、多设备同步及延迟调节。": "Two people can listen together more easily with their own headphones. SoundShare uses a lightweight relay to connect existing devices while preserving independent controls. The first PCB has completed board-level functional validation, and dual A2DP, multi-device synchronization, and delay adjustment have been implemented.",
   "PROJECT 03 · WEB EXTENSION": "PROJECT 03 · WEB EXTENSION",
   "在原来的页面里，继续阅读。": "Keep reading on the same page.",
   "浏览器扩展": "Browser extension",
@@ -889,11 +870,6 @@
     "Equipment Testing Intern"
   ],
   [
-    "角色：个人独立全链路开发",
-    "角色：個人獨立全鏈路開發",
-    "Role: Sole developer"
-  ],
-  [
     "基于ESP32搭建蓝牙PCM接收、实时缓存、40 kHz超声调制、功放与换能器阵列发声链路，完成第一代工程样机验证。",
     "基於ESP32搭建藍牙PCM接收、即時緩存、40 kHz超聲調制、功放與換能器陣列發聲鏈路，完成第一代工程樣機驗證。",
     "Built and validated a first-generation ESP32 prototype spanning Bluetooth PCM reception, real-time buffering, 40 kHz modulation, amplification and an ultrasonic transducer array."
@@ -922,16 +898,6 @@
     "工程工具与软件项目",
     "工程工具與軟件項目",
     "Engineering Tools & Software"
-  ],
-  [
-    "面向跨生态多人蓝牙音频共享的轻量化硬件中继。个人独立完成首版PCB、嵌入式音频链路及多端控制开发，当前硬件原型与核心音频、控制流程已完成首轮验证。",
-    "面向跨生態多人藍牙音頻共享的輕量化硬件中繼。個人獨立完成首版PCB、嵌入式音頻鏈路及多端控制開發，目前硬件原型與核心音頻、控制流程已完成首輪驗證。",
-    "A lightweight relay that lets people share Bluetooth audio across device ecosystems. I independently developed the first PCB, embedded audio pipeline and cross-platform controls, and completed initial testing of the hardware and core audio and control functions."
-  ],
-  [
-    "个人独立全链路开发",
-    "個人獨立全鏈路開發",
-    "SOLE DEVELOPER"
   ],
   [
     "独立完成iPhone、iPad、Android、微信小程序与Apple Watch控制端开发及联调，覆盖设备发现、连接状态、参数配置、同步校准与异常反馈。",
@@ -1062,20 +1028,6 @@
     "Independently completed PCB schematics and layout, fabrication, soldering, bring-up and board-level validation, establishing stable connections between the prototype and mobile devices."
   ],
   [
-    "独立实现并验证音源终端－蓝牙中继－多播放终端链路，覆盖A2DP输入/输出、多设备连接、音频缓存与同步、独立音量、声道分配及延迟校准。",
-    "獨立實現並驗證音源終端－藍牙中繼－多播放終端鏈路，涵蓋A2DP輸入/輸出、多設備連接、音頻緩存與同步、獨立音量、聲道分配及延遲校準。",
-    "Independently implemented and validated the source–Bluetooth relay–multiple playback device path, covering A2DP input/output, multi-device connections, buffering and synchronization, independent volume, channel assignment and latency calibration."
-  ]
-].forEach(([source, traditional, english]) => { cn[source] = source; tw[source] = traditional; en[source] = english; });
-
-  // Localize descriptive English labels; only product/protocol names stay static.
-  [
-  [
-    "CONSUMER ELECTRONICS · HARDWARE · EMBEDDED · AUDIO",
-    "消费电子 · 硬件 · 嵌入式 · 音频",
-    "消費電子 · 硬件 · 嵌入式 · 音頻"
-  ],
-  [
     "Consumer Electronics · Embedded Audio",
     "消费电子 · 嵌入式音频",
     "消費電子 · 嵌入式音頻"
@@ -1169,26 +1121,6 @@
     "First PCB · Hardware Bring-up",
     "首版PCB · 硬件上电调试",
     "首版PCB · 硬件上電調試"
-  ],
-  [
-    "Dual A2DP · Sync · Delay",
-    "双路A2DP · 同步 · 延迟",
-    "雙路A2DP · 同步 · 延遲"
-  ],
-  [
-    "I²S Slave · A2DP Source",
-    "I²S从机 · A2DP音源",
-    "I²S從機 · A2DP音源"
-  ],
-  [
-    "BLE GATT Control",
-    "BLE GATT控制",
-    "BLE GATT控制"
-  ],
-  [
-    "Dual A2DP",
-    "双路A2DP",
-    "雙路A2DP"
   ],
   [
     "Independent Volume",
@@ -1439,11 +1371,6 @@
     "RayNeo Innovation Technology (Shenzhen) Co., Ltd."
   ],
   [
-    "实现音源终端－蓝牙中继－多播放终端链路，覆盖A2DP输入/输出、音频缓存、独立音量与声道分配。已验证多品牌音箱、TWS耳机和头戴式耳机，支持±40ms延迟调节。",
-    "實現音源終端－藍牙中繼－多播放終端鏈路，涵蓋A2DP輸入/輸出、音頻緩存、獨立音量與聲道分配。已驗證多品牌音箱、TWS耳機和頭戴式耳機，支援±40ms延遲調節。",
-    "Implemented the source–Bluetooth relay–multiple playback device pipeline, including A2DP input/output, audio buffering, independent volume and channel assignment. Tested speakers, true wireless earbuds and over-ear headphones from multiple brands, with adjustable delay of ±40 ms."
-  ],
-  [
     "与ASRtest共同构成端侧音频测试平台，集成6组声音事件/场景模型。支持录音、WAV批测与日志，完成EfficientAT的ONNX适配、Accelerate前处理及与PyTorch参考实现的一致性校验。",
     "與ASRtest共同構成端側音頻測試平台，整合6組聲音事件/場景模型。支援錄音、WAV批測與日誌，完成EfficientAT的ONNX適配、Accelerate前處理及與PyTorch參考實現的一致性校驗。",
     "Part of an on-device audio testing platform with ASRtest, integrating six groups of sound-event and acoustic-scene models. Supports recording, batch WAV tests and logging, with EfficientAT adapted to ONNX, Accelerate preprocessing and consistency checks against the PyTorch reference."
@@ -1487,6 +1414,64 @@
     ["参与超声波刀设备调试与性能测试，调整工作频率和驱动参数，记录设备运行状态，对比不同参数组合下的表现。", "參與超聲波刀設備調試與性能測試，調整工作頻率和驅動參數，記錄設備運行狀態，比較不同參數組合下的表現。", "Helped tune and test ultrasonic cutting equipment by adjusting operating frequencies and drive parameters, monitoring operation, and comparing performance across settings."],
     ["协助样机调试和异常复现，整理测试数据并反馈问题，积累超声换能器与驱动系统的调试经验。", "協助樣機調試和異常重現，整理測試數據並回報問題，累積超聲換能器與驅動系統的調試經驗。", "Helped debug prototypes, reproduce faults, organize test data, and report issues while gaining hands-on experience with ultrasonic transducers and drive systems."]
   ].forEach(([source, traditional, english]) => { cn[source] = source; tw[source] = traditional; en[source] = english; });
+
+  // SoundShare public product page and home card.
+  [
+    ["音享贴是一款跨品牌蓝牙音频共享配件。一部手机或电脑连接两副耳机或两台音箱，支持独立音量与播放时差调节。", "音享貼是一款跨品牌藍牙音訊共享配件。一部手機或電腦連接兩副耳機或兩台喇叭，支援獨立音量與播放時差調節。", "SoundShare lets two pairs of headphones or two speakers from different brands share audio from one phone or computer, with separate volume and timing controls."],
+    ["双路控制", "雙路控制", "Controls"],
+    ["原型验证", "原型驗證", "Prototype"],
+    ["一起听，各自调。", "一起聽，各自調。", "Listen together."],
+    ["音享贴把手机或电脑的声音传到两副蓝牙耳机，或两台不同品牌的蓝牙音箱。", "音享貼把手機或電腦的聲音傳到兩副藍牙耳機，或兩台不同品牌的藍牙喇叭。", "Share audio from one phone or computer with two pairs of Bluetooth headphones or two Bluetooth speakers, even across brands."],
+    ["试试双路控制", "試試雙路控制", "Try the controls"],
+    ["查看使用场景", "查看使用場景", "See it in use"],
+    ["白色音享贴蓝牙音频共享配件", "白色音享貼藍牙音訊共享配件", "White SoundShare Bluetooth audio accessory"],
+    ["产品外观概念图", "產品外觀概念圖", "Product concept render"],
+    ["用手边的设备一起听。", "用手邊的裝置一起聽。", "Listen together with the gear you own."],
+    ["两个人看一块屏幕，各自听到完整的立体声。换到户外，两台音箱也能播同一首歌。", "兩個人看一塊螢幕，各自聽到完整的立體聲。換到戶外，兩台喇叭也能播同一首歌。", "Watch together and hear the full stereo mix on both pairs of headphones. Outdoors, bring two speakers and share a playlist."],
+    ["深夜看球", "深夜看球", "A late-night match"],
+    ["室友已经睡了。笔记本上的比赛还在继续，两个人戴上各自的耳机，都能听到解说。", "室友已經睡了。筆電上的比賽還在繼續，兩個人戴上各自的耳機，都能聽到解說。", "Watch on one laptop with two pairs of headphones. You both hear the commentary without waking your roommates."],
+    ["散步听歌", "散步聽歌", "A shared playlist"],
+    ["一个人喜欢把鼓点听得更清楚，另一个人想留意周围的声音。调低自己的音量，对方那边照旧。", "一個人喜歡把鼓點聽得更清楚，另一個人想留意周圍的聲音。調低自己的音量，對方那邊照舊。", "One of you likes a louder beat. The other wants to hear the street. Turn your own volume down without changing theirs."],
+    ["露营放歌", "露營播歌", "Music at camp"],
+    ["朋友各带来一台音箱，品牌也不同。把两台音箱分别放在餐桌和帐篷旁，播放同一份歌单。", "朋友各帶來一台喇叭，品牌也不同。把兩台喇叭分別放在餐桌和帳篷旁，播放同一份歌單。", "Connect two speakers from different brands and play the same playlist by the picnic table and the tent."],
+    ["双路控制", "雙路控制", "Controls"],
+    ["音量可以分开调。", "音量可以分開調。", "Your volume, your call."],
+    ["先试着只调低一副耳机的音量。再打开音量同步，拖动任意一条滑块，两边就会一起变化。两台音箱联播时，还可以在应用里微调出声时差。", "先試著只調低一副耳機的音量。再開啟音量同步，拖動任一滑桿，兩邊就會一起變化。兩台喇叭聯播時，還可以在應用程式裡微調出聲時差。", "Turn down one pair of headphones. Then link the controls and move either slider to adjust both. For speakers, the companion app also lets you fine-tune the timing."],
+    ["音量示意", "音量示意", "Volume demo"],
+    ["音量同步", "音量同步", "Link volumes"],
+    ["设备1", "裝置1", "Device 1"],
+    ["设备2", "裝置2", "Device 2"],
+    ["仅作交互演示，不会改变设备音量。", "僅作互動示範，不會改變裝置音量。", "This demo won’t change your device volume."],
+    ["独立全栈开发", "獨立全端開發", "Solo full-stack development"],
+    ["从第一块电路板到双路播放", "從第一塊電路板到雙路播放", "From the first board to two audio outputs"],
+    ["我独立完成了音享贴的硬件设计、嵌入式固件和多端控制应用开发。从首版电路板的设计、焊接与调试，到两台蓝牙设备同时播放立体声，我逐步完成了软硬件联调和实机验证。", "我獨立完成了音享貼的硬體設計、嵌入式韌體和多端控制應用程式開發。從首版電路板的設計、焊接與除錯，到兩台藍牙裝置同時播放立體聲，我逐步完成了軟硬體整合與實機驗證。", "I built SoundShare independently, from the hardware and embedded firmware to the companion apps. I designed, soldered and tested the first circuit board, then verified that the prototype could stream stereo audio to two Bluetooth devices at once."],
+    ["设备兼容性", "裝置相容性", "Compatibility"],
+    ["从入耳式耳机到蓝牙音箱", "從入耳式耳機到藍牙喇叭", "From earbuds to speakers"],
+    ["已用多个品牌的真无线耳机、头戴式耳机和蓝牙音箱验证连接与播放。不同型号的组合仍需逐一测试。", "已用多個品牌的真無線耳機、頭戴式耳機和藍牙喇叭驗證連接與播放。不同型號的組合仍需逐一測試。", "I tested pairing and playback with wireless earbuds, over-ear headphones and speakers from several brands. Compatibility still depends on the specific pairing."],
+    ["播放校准", "播放校準", "Timing"],
+    ["让两台音箱的鼓点对齐", "讓兩台喇叭的鼓點對齊", "Matching the beat"],
+    ["同一声鼓点，听起来可能有两下。原型支持按0.5ms的步长微调两路播放时差。看视频时，声音和画面是否对齐还需单独验证。", "同一聲鼓點，聽起來可能有兩下。原型支援以0.5ms為單位微調兩路播放時差。看影片時，聲音和畫面是否對齊還需單獨驗證。", "When a single beat sounds like two, you can adjust the relative timing in 0.5 ms steps. Lip sync with video is a separate test."],
+    ["每台设备，单独控制。", "每台裝置，單獨控制。", "A control for each device."],
+    ["手机和平板上能看到两台设备的连接状态，抬腕就能调节音量。Windows客户端也支持设备连接和音量同步。", "手機和平板上能看到兩台裝置的連接狀態，抬腕就能調節音量。Windows用戶端也支援裝置連接和音量同步。", "Check both connections on a phone or tablet and adjust volume from your wrist. The Windows app also supports pairing and linked volume controls."],
+    ["微信小程序", "微信小程式", "WeChat Mini Program"],
+    ["连接设备", "連接裝置", "Pair devices"],
+    ["查看附近的音享贴，选择要连接的设备。", "查看附近的音享貼，選擇要連接的裝置。", "Find a nearby SoundShare and select it to connect."],
+    ["调节音量", "調節音量", "Adjust volume"],
+    ["拖动滑块快速调节，或用加减键微调。", "拖動滑桿快速調節，或用加減鍵微調。", "Drag the slider or use the plus and minus buttons for small changes."],
+    ["在微信里连接", "在微信裡連接", "Connect in WeChat"],
+    ["通过小程序查找设备、管理连接和调节音量，无需另外安装应用。", "透過小程式尋找裝置、管理連接和調節音量，無需另外安裝應用程式。", "Find devices, manage connections and adjust volume without installing a separate app."],
+    ["腕上调音", "腕上調音", "Wrist controls"],
+    ["在手表上分别查看和调节两路音量。", "在手錶上分別查看和調節兩路音量。", "Check and adjust each volume from your wrist."],
+    ["同步设置", "同步設定", "Sync settings"],
+    ["开启音量同步后，查看两路的延迟设置。", "開啟音量同步後，查看兩路的延遲設定。", "Link the volumes and check the timing offset."],
+    ["两台设备并排看", "兩台裝置並排看", "Side-by-side controls"],
+    ["在同一屏幕查看两台设备的连接状态和音量，直接选择要调整的那一台。", "在同一螢幕查看兩台裝置的連接狀態和音量，直接選擇要調整的那一台。", "See both connections and volume levels at once, then select the device you want to adjust."],
+    ["你想把哪两台设备连在一起？", "你想把哪兩台裝置連在一起？", "Which devices would you pair?"],
+    ["如果你也遇到过两副耳机或两台音箱没法一起播放的情况，欢迎告诉我设备型号和当时的使用场景。", "如果你也遇到過兩副耳機或兩台喇叭沒法一起播放的情況，歡迎告訴我裝置型號和當時的使用場景。", "If you’ve had trouble sharing audio, tell me which headphones or speakers you used and what you wanted to do."],
+    ["角色：独立全栈开发", "角色：獨立全端開發", "Role: Solo full-stack developer"],
+    ["跨品牌蓝牙音频共享", "跨品牌藍牙音訊共享", "Cross-brand Bluetooth audio"],
+    ["一部手机或电脑连接两副蓝牙耳机，各自调节音量。也可以让两台不同品牌的音箱一起放歌，微调出声时差。已完成硬件原型和多端控制应用的联调。", "一部手機或電腦連接兩副藍牙耳機，各自調節音量。也可以讓兩台不同品牌的喇叭一起播歌，微調出聲時差。已完成硬體原型和多端控制應用程式的聯調。", "Share audio from one phone or computer with two pairs of headphones, each with its own volume. Pair speakers from different brands and fine-tune their timing. I built and tested the prototype with its companion apps."]
+  ].forEach(([source, traditional, english]) => { tw[source] = traditional; en[source] = english; });
 
   const pageTitles = {
     'other-projects': { 'zh-CN': '工程工具与软件项目 · 罗宇伦Roy Luo', 'zh-TW': '工程工具與軟件項目 · 羅宇倫Roy Luo', en: 'Engineering Tools & Software · Roy Luo' },

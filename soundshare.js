@@ -1,7 +1,7 @@
 const progress = document.getElementById('ssProgress');
 const year = document.getElementById('ssYear');
 const nav = document.querySelector('.ss-nav');
-const art = document.querySelector('.app-icon-stage');
+const art = document.querySelector('.ss-product');
 const hero = document.querySelector('.ss-hero');
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 if (year) year.textContent = new Date().getFullYear();
@@ -17,7 +17,7 @@ const observer = new IntersectionObserver((entries) => {
 document.documentElement.classList.add('reveal-ready');
 document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
 
-document.querySelectorAll('.feature-cards .reveal, .ui-grid .reveal, .scene-grid .reveal').forEach((el, i) => {
+document.querySelectorAll('.ui-grid .reveal, .scene-grid .reveal').forEach((el, i) => {
   el.style.transitionDelay = `${Math.min((i % 4) * 125, 380)}ms`;
 });
 
@@ -40,3 +40,20 @@ window.addEventListener('scroll', () => {
 }, { passive: true });
 window.addEventListener('resize', update);
 update();
+
+// This control preview only changes the two on-page sliders.
+const linkVolumes = document.getElementById('ssLink');
+const volumes = [...document.querySelectorAll('.demo-channel input')];
+let lastVolume = volumes[0];
+function updateVolumes(source) {
+  lastVolume = source;
+  volumes.forEach(input => {
+    if (linkVolumes.checked) input.value = source.value;
+    const level = input.value + '%';
+    input.setAttribute('aria-valuetext', level);
+    input.parentElement.querySelector('output').value = level;
+  });
+}
+volumes.forEach(input => input.addEventListener('input', () => updateVolumes(input)));
+linkVolumes.addEventListener('change', () => updateVolumes(lastVolume));
+updateVolumes(lastVolume);
